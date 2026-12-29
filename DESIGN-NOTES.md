@@ -55,3 +55,5 @@ Frisbeen følger alltid brukerens scrolling. Ingen av/på-knapp. Trær ligger i 
 Kortet ned prosjekttekstene og ID Studio-introduksjonen. «Bak prosjektene» sier nå eksplisitt at Asbjørn lager ting for å lære, bruker KI underveis og vil lage gode, trygge tjenester som løser problemer. Dette beskriver en ambisjon, ikke en påstand om dokumentert sikkerhet i alle prosjektene.
 
 Åpningsillustrasjonen beholder frisbeen og høydekurvene, men fjerner mållinjer, snitt, tekniske merkelapper og teksten rundt skiven. En liten skog erstatter snittet. Banen har nå 21 trær, et svakt spor etter disken og en kort bevegelse i trekronene ved passering. Redusert bevegelse slår av de ekstra effektene; frisbeen følger fortsatt scrollen.
+
+Frisbeen i åpningen er deretter gitt skrå vinkel, en synlig støpt kant, lys på overflaten og en svak skygge. AR-monogrammet og navnet står som et trykk på selve disken.
