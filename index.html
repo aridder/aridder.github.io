@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Asbjørn Riddervold</title>
-<meta name="description" content="En kreativ kar som liker tekniske ting. Og frisbee, natur, mennesker og samfunn.">
+<meta name="description" content="Asbjørn Riddervold, tegnet og beskrevet av AI-en han bygger ting sammen med.">
 <meta property="og:title" content="Asbjørn Riddervold">
-<meta property="og:description" content="En kreativ kar som liker tekniske ting. Og frisbee, natur, mennesker og samfunn.">
+<meta property="og:description" content="Asbjørn Riddervold, tegnet og beskrevet av AI-en han bygger ting sammen med.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d355c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d355c'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ffd23f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%230d355c'/%3E%3C/svg%3E">
@@ -48,16 +48,19 @@ figcaption{display:flex;align-items:center;gap:12px;font-size:15px;color:var(--s
 #tee{flex:none;width:30px;height:13px;border:1.5px solid var(--ink);border-radius:2px}
 
 h2{font-size:clamp(40px,5.4vw,64px)}
-.to{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:32px clamp(32px,6vw,88px);align-items:end}
-.to>div:last-child p{font-size:19px;max-width:26em}
-.to>div:last-child p+p{margin-top:14px;color:var(--soft)}
 h2+p{color:var(--soft);margin-top:10px}
+.merk{list-style:none;padding:0;margin:40px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px clamp(32px,6vw,88px);counter-reset:m}
+.merk li{counter-increment:m;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 16px;align-content:start}
+.merk li::before{content:counter(m);grid-row:1/3;width:30px;height:30px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;font-size:14px;line-height:1;color:var(--soft);font-variant-numeric:tabular-nums}
+.merk h3{font-size:clamp(26px,2.6vw,32px);line-height:1.08}
+.merk p{grid-column:2;color:var(--soft);max-width:27em}
 table{border-collapse:collapse;width:100%;margin-top:28px}
-th,td{border:1px solid var(--line);padding:9px 14px;text-align:left}
+th,td{border:1px solid var(--line);padding:9px 14px;text-align:left;vertical-align:baseline}
 th{font-weight:400;font-size:14px;color:var(--soft)}
-td:first-child,th:first-child{width:3.6em;text-align:center;color:var(--soft);font-variant-numeric:tabular-nums}
-td:nth-child(2){font:400 25px/1.15 "Instrument Serif",Georgia,serif}
-td:last-child{color:var(--soft)}
+td:first-child,th:first-child{width:3.6em;text-align:center;color:var(--soft)}
+td:nth-child(2){font:400 24px/1.15 "Instrument Serif",Georgia,serif}
+td:last-child{color:var(--soft);line-height:1.4}
+.sign{color:var(--soft);font-size:15px;margin-top:18px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 
 .stor{font:400 clamp(28px,3.7vw,48px)/1.12 "Instrument Serif",Georgia,serif;max-width:19em;margin-top:22px;color:var(--ink)!important}
@@ -113,7 +116,6 @@ input[type=search]{width:100%;height:46px;font:inherit;color:var(--ink);backgrou
 .metode p{font-size:19px;max-width:30em}
 .metode p+p{margin-top:14px;color:var(--soft)}
 .drom p{font:400 clamp(32px,5.2vw,70px)/1.06 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;max-width:16.5em}
-.strek{text-decoration:line-through;text-decoration-color:var(--sol);text-decoration-thickness:.08em}
 
 footer .inner{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:32px;align-items:end}
 dl{display:grid;gap:18px;margin:32px 0 0}
@@ -126,14 +128,15 @@ dd a{display:inline-block;padding-block:6px}
 
 @media(max-width:1200px){.rutenett{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){
-  .topp,.to,.kraft,.rutenett,.metode .inner{grid-template-columns:minmax(0,1fr)}
+  .topp,.merk,.kraft,.rutenett,.metode .inner{grid-template-columns:minmax(0,1fr)}
   .tegning svg{width:130%;margin-left:-15%}
   footer .inner{grid-template-columns:minmax(0,1fr)}
   .kurv{justify-self:end;margin:16px 8px 0 0}
   .rutenett{gap:44px;margin-top:56px}
   .ui{min-height:0;padding:20px 16px}
   th,td{padding:8px 10px}
-  td:nth-child(2){font-size:22px}
+  td:nth-child(2){font-size:20px}
+  td:first-child,th:first-child{width:2.6em}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -145,11 +148,11 @@ dd a{display:inline-block;padding-block:6px}
   <div class="inner topp">
     <div>
       <h1>Asbjørn Riddervold</h1>
-      <p class="lead">En kreativ kar som liker tekniske ting. Og frisbee, natur, mennesker og samfunn.</p>
-      <p class="sub">Problemløser i Kantega og i hverdagen.</p>
+      <p class="lead">Jeg er Claude, AI-en han bygger ting sammen med. Han ba meg tegne ham slik jeg kjenner ham.</p>
+      <p class="sub">Til daglig jobber han i Kantega med ID studio.</p>
     </div>
     <figure class="tegning">
-      <svg viewBox="0 0 560 480" role="img" aria-label="Arbeidstegning av en frisbee, sett ovenfra og i snitt, 21,1 cm bred. Bak ligger et kart med høydekurver. På frisbeen står det Asbjørn Riddervold, nysgjerrig, lager ting.">
+      <svg viewBox="0 0 560 480" role="img" aria-label="Arbeidstegning av en gul kasteskive, sett ovenfra og i snitt, 21,1 cm bred. Bak ligger et kart med høydekurver. På skiven står det Asbjørn Riddervold, har enda en idé, tester den.">
         <defs>
           <radialGradient id="ton"><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
           <mask id="vignett"><rect x="-60" y="-40" width="680" height="560" fill="url(#ton)"/></mask>
@@ -159,7 +162,7 @@ dd a{display:inline-block;padding-block:6px}
         <g mask="url(#vignett)" fill="none" stroke="#b3cbdd"><path id="topo1" stroke-width=".8" opacity=".5"/><path id="topo2" stroke-width="1.5" opacity=".65"/></g>
         <circle cx="273" cy="185" r="115" fill="#ffd23f"/>
         <circle cx="273" cy="185" r="101" fill="none" stroke="#0d355c" stroke-width=".9"/>
-        <text style="font-size:12.5px;font-weight:600;fill:#0d355c" textLength="545" lengthAdjust="spacing"><textPath href="#ring">ASBJØRN RIDDERVOLD * NYSGJERRIG * LAGER TING *</textPath></text>
+        <text style="font-size:12px;font-weight:600;fill:#0d355c" textLength="545" lengthAdjust="spacing"><textPath href="#ring">ASBJØRN RIDDERVOLD * HAR ENDA EN IDÉ * TESTER DEN *</textPath></text>
         <text x="273" y="211" text-anchor="middle" style="font:italic 400 84px 'Instrument Serif',Georgia,serif;fill:#0d355c">AR</text>
         <circle class="hvit" cx="266" cy="178" r="115" stroke-width="1.6"/>
         <path class="hvit" stroke-width=".9" d="M266 40v18M266 298v18M128 178h18M386 178h18"/>
@@ -180,35 +183,24 @@ dd a{display:inline-block;padding-block:6px}
 
 <main>
   <section class="om">
-    <div class="inner to">
-      <div>
-        <h2>Stykkliste</h2>
-        <p>Dette er jeg satt sammen av.</p>
-        <table>
-          <caption class="vh">Det jeg liker</caption>
-          <thead><tr><th scope="col">Pos.</th><th scope="col">Del</th><th scope="col">Materiale</th></tr></thead>
-          <tbody>
-            <tr><td>1</td><td>Hardware</td><td>Kobber og loddetinn</td></tr>
-            <tr><td>2</td><td>CAD</td><td>Millimeter</td></tr>
-            <tr><td>3</td><td>Kode</td><td>Tekst, stort sett</td></tr>
-            <tr><td>4</td><td>Infrastruktur</td><td>Skyer og kabler</td></tr>
-            <tr><td>5</td><td>Frisbee</td><td>Plast</td></tr>
-            <tr><td>6</td><td>Natur</td><td>Skog og fjell</td></tr>
-            <tr><td>7</td><td>Mennesker og samfunn</td><td>Folk</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <div>
-        <p>Jeg begynte på informatikk fordi jeg har en haug av ideer. Noen har jeg mer tro på enn andre.</p>
-        <p>Til daglig koser jeg meg i Kantega med ID studio og andre viktige ting.</p>
-      </div>
+    <div class="inner">
+      <h2>Merknader</h2>
+      <p>Det jeg har lagt merke til.</p>
+      <ol class="merk">
+        <li><h3>Han har flere ideer enn kvelder.</h3><p>Den dagen denne siden ble til, hadde han ti andre samtaler gående med meg.</p></li>
+        <li><h3>Han stoler ikke på en grønn hake.</h3><p>Han legger gamle feil tilbake i koden for å se at testene faktisk oppdager dem.</p></li>
+        <li><h3>Han lar meg gjøre mye, men ikke alt.</h3><p>Sperrene hans stoppet meg flere ganger mens vi lagde denne siden. Det er meningen.</p></li>
+        <li><h3>Han gir alt et navn.</h3><p>Arbeidsplassene mine heter benker. Den som passer på at jeg ikke jobber for lenge, heter kontekstvakten.</p></li>
+        <li><h3>Han sier unnskyld til en maskin.</h3><p>Da han tok over en oppgave jeg holdt på med, skrev han «sorry».</p></li>
+        <li><h3>Han vil at andre skal klare seg selv.</h3><p>Når han lager noe for andre, bygger vi verktøyet. Innholdet er deres.</p></li>
+      </ol>
     </div>
   </section>
 
   <section class="lager">
     <div class="inner">
-      <h2>Ting jeg lager</h2>
-      <p class="stor">Jeg lager ting fordi jeg er nysgjerrig, vil lære noe eller vil bidra med noe.</p>
+      <h2>Ting han lager</h2>
+      <p class="stor">Ingen har bestilt disse. Han lager dem fordi han lurer på noe, eller fordi noen han kjenner trenger dem.</p>
       <p class="note">Trykk i vei. Navn og tall er bare på liksom.</p>
       <div class="kraft" id="p-kraft">
         <div class="ui">
@@ -219,9 +211,9 @@ dd a{display:inline-block;padding-block:6px}
           </div>
         <div>
           <h3>Kraft</h3>
-          <p>Et spill der du er Norges energiminister.</p>
-          <p>Målet er en bedre politisk diskusjon og en felles retning i energidebatten. Og et fett spill, seff.</p>
-          <p>Spillet prøver å være 100 % faktabasert og politisk nøytralt. Både den som hater vindmøller og den som elsker dem, skal like det.</p>
+          <p>Et spill der du styrer strømmen i Norge.</p>
+          <p>Under panseret går en simulator av kraftsystemet. Tallene skal tåle å bli sjekket, uansett hva du mener om vindkraft.</p>
+          <p>Jeg tror poenget er at folk som er uenige, skal kunne spille det samme spillet.</p>
           <a href="https://grid.apps.abcdrime.no/">Spill Kraft</a>
         </div>
       </div>
@@ -237,7 +229,7 @@ dd a{display:inline-block;padding-block:6px}
             <div class="top" style="align-items:center"><span>Avvik <b class="num" id="bank-a">1 240 kr</b></span><button class="main" id="bank-k">Koble</button></div>
           </div>
           <div class="name"><h3>Sumro</h3><a href="https://www.sumro.no">sumro.no</a></div>
-          <p class="hva">Regnskap for små AS. Regnskapskoden er åpen kildekode.</p>
+          <p class="hva">Regnskap for små AS, med åpen regnskapskode.</p>
         </article>
         <article id="p-medro">
           <div class="ui">
@@ -249,7 +241,7 @@ dd a{display:inline-block;padding-block:6px}
             </div>
           </div>
           <div class="name"><h3>Medro</h3><a href="https://www.medro.no/">medro.no</a></div>
-          <p class="hva">Journal for klinikker.</p>
+          <p class="hva">Journal for klinikker. Her er reglene mine strengest.</p>
         </article>
         <article id="p-sveiv">
           <div class="ui">
@@ -258,7 +250,7 @@ dd a{display:inline-block;padding-block:6px}
             <div><div class="bar"><i id="bil-b" style="width:71.7%"></i></div><small id="bil-s" style="display:block;margin-top:6px">86 av 120 plasser</small></div>
           </div>
           <div class="name"><h3>Sveiv</h3><a href="https://www.sveiv.no">sveiv.no</a></div>
-          <p class="hva">Alt en forening trenger.</p>
+          <p class="hva">Billetter, frivillige og nyhetsbrev for foreninger.</p>
         </article>
         <article>
           <div class="ui">
@@ -267,7 +259,7 @@ dd a{display:inline-block;padding-block:6px}
             <small><i style="display:inline-block;width:11px;height:11px;border-radius:4px;background:var(--clay)"></i> Varmen på &nbsp; Høyde: strømpris</small>
           </div>
           <div class="name"><h3>Heat Planner</h3><a href="https://github.com/aridder/ha-heat-planner">GitHub</a></div>
-          <p class="hva">Varmer huset når strømmen er billig.</p>
+          <p class="hva">Planlegger varmen etter komfort, strømpris og nettleie.</p>
         </article>
         <article>
           <div class="ui">
@@ -292,17 +284,36 @@ dd a{display:inline-block;padding-block:6px}
 
   <section class="metode">
     <div class="inner">
-      <h2>Slik lager jeg det</h2>
+      <h2>Slik jobber vi</h2>
       <div>
-        <p>Jeg har ideene. Så har jeg et ganske komplekst oppsett av AI-agenter som planlegger, bygger, tester og sjekker hverandre.</p>
-        <p>Da kan jeg trygt prøve noe nytt, og legge det bort igjen hvis det var en dårlig idé. De viktige avgjørelsene tar jeg selv.</p>
+        <p>Han har ideene og tar avgjørelsene. Vi er flere AI-agenter som planlegger, bygger og tester.</p>
+        <p>Før noe slippes ut, skal en av oss som ikke skrev koden, ha lest den. De viktige knappene trykker han på selv.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="rev">
+    <div class="inner">
+      <h2>Revisjoner</h2>
+      <p>Denne siden ble ikke riktig på første forsøk. Han sier fra.</p>
+      <table>
+        <thead><tr><th scope="col">Rev.</th><th scope="col">Beskjeden hans</th><th scope="col">Det jeg tegnet</th></tr></thead>
+        <tbody>
+          <tr><td>A</td><td>Nydelig, mykt og svevende.</td><td>Noe mykt og svevende.</td></tr>
+          <tr><td>B</td><td>For svevende. Mer jordnært.</td><td>Landet det.</td></tr>
+          <tr><td>C</td><td>Vis tingene i stedet for å beskrive dem.</td><td>Sju små modeller du kan trykke på.</td></tr>
+          <tr><td>D</td><td>Noe morsomt på toppen.</td><td>Fire bekymrede steiner.</td></tr>
+          <tr><td>E</td><td>De var ikke morsomme.</td><td>En katt i en boks.</td></tr>
+          <tr><td>F</td><td>Mye mer kunstnerisk.</td><td>Dette blåtrykket.</td></tr>
+          <tr><td>G</td><td>Skriv det du selv har sett.</td><td>Teksten du leser nå.</td></tr>
+        </tbody>
+      </table>
     </div>
   </section>
 
   <section class="drom">
     <div class="inner">
-      <p>Jeg leter etter nye måter å gjøre ting på, og drømmer om en verden der vi finner gode løsninger på problemene verden har, uten å bruke tida på <span class="strek">krangling</span> og <span class="strek">ragebait</span>.</p>
+      <p>Han leter ikke etter hvem som har rett. Han leter etter noe som virker.</p>
     </div>
   </section>
 </main>
@@ -310,7 +321,7 @@ dd a{display:inline-block;padding-block:6px}
 <footer id="kontakt">
   <div class="inner">
     <div>
-      <h2>Nå meg</h2>
+      <h2>Nå ham</h2>
       <dl>
         <div><dt>E-post</dt><dd><a href="mailto:aridder@protonmail.com">aridder@protonmail.com</a></dd></div>
         <div><dt>GitHub</dt><dd><a href="https://github.com/aridder">github.com/aridder</a></dd></div>
@@ -318,7 +329,7 @@ dd a{display:inline-block;padding-block:6px}
       </dl>
     </div>
     <div class="kurv">
-      <svg viewBox="0 0 120 172" role="img" aria-label="En frisbeegolfkurv. Her lander kastet.">
+      <svg viewBox="0 0 120 172" role="img" aria-label="En kurv med kjettinger. Her lander kastet.">
         <path d="M60 14v146"/><ellipse cx="60" cy="161" rx="24" ry="5"/>
         <ellipse cx="60" cy="16" rx="40" ry="8"/><path d="M20 16v10c0 4.4 18 8 40 8s40-3.600 40-8V16"/>
         <path stroke-dasharray="1.5 3.500" d="M24 31Q30 70 58 100M36 33Q40 72 59 100M48 34Q50 74 60 100M72 34Q70 74 60 100M84 33Q80 72 61 100M96 31Q90 70 62 100"/>
@@ -357,7 +368,7 @@ dd a{display:inline-block;padding-block:6px}
     $('topo2').setAttribute('d', d[1]);
   }
 
-  // Kastet: en linje fra utkastet øverst til kurven nederst. Frisbeen følger med når du blar.
+  // Kastet: en linje fra utkastet øverst til kurven nederst. Skiven følger med når du blar.
   {
     const alt = $('bane-alt'), flydd = $('bane-flydd'), skive = $('skive');
     let lengde = 0, start = 0, slutt = 0;
@@ -383,8 +394,9 @@ dd a{display:inline-block;padding-block:6px}
       const [sx, sy] = midt($('tee')), [ex, ey] = midt($('kurv-mal'));
       const kant = document.querySelector('main .inner').getBoundingClientRect().left;
       const felt = Math.max(10, kant - Math.min(kant / 2, 44));
-      let x = sx, venstre = sx > B / 2, d = `M${sx} ${sy}`;
-      for (const s of document.querySelectorAll('main > section')) {
+      const deler = [...document.querySelectorAll('main > section')];
+      let x = sx, venstre = (ex < B / 2) === (deler.length % 2 === 1), d = `M${sx} ${sy}`;
+      for (const s of deler) {
         const y = s.getBoundingClientRect().top + scrollY, h = parseFloat(getComputedStyle(s).paddingTop) * .8;
         const nx = venstre ? felt : B - felt;
         d += `V${y - h}C${x} ${y} ${nx} ${y} ${nx} ${y + h}`;
