@@ -6,7 +6,7 @@ Siden beholder blåtrykket, frisbeetegningen, kastet og prosjektoppsettet. Demoe
 
 - **Medro:** offentlig forside på https://www.medro.no/ — varm lys bakgrunn, plommefarger, Inter og serifoverskrifter, timebok og pasientsvar. Miniatyren representerer dette uttrykket; den er ikke en innbygd produksjonsapp.
 - **Sveiv:** https://www.sveiv.no/ — Rubik / Baloo 2, bringebær, korall, lyse billetter, innslipp og deltakerantall.
-- **Kraft:** offentlig grensesnitt og CSS på https://grid.apps.abcdrime.no/ — mørk blågrønn flate, mintmarkeringer, kart og produksjon/behov. Regnestykket i demoen bruker et oppdiktet døgn og er ikke spillets faktiske simulator.
+- **Kraft:** offentlig grensesnitt og CSS på https://grid.apps.abcdrime.no/ — mørk blågrønn flate, mintmarkeringer, kart og produksjon/behov. Regnestykket i demoen bruker en oppdiktet region med produksjon, etterspørsel, vær og nettgrense og er ikke spillets faktiske simulator.
 - **Landskapshistorie:** offentlig grensesnitt og CSS på https://www.landskapshistorie.no/ — Cormorant Garamond / Hanken Grotesk, kullsvart, isblått, stein og mose. Tverrsnittet er en prinsippskisse, ikke et geografisk kart.
 - **Heat Planner:** offentlig README og kortets CSS i https://github.com/aridder/ha-heat-planner — temperaturhierarki og originale farger for komfort, forvarming og sparing. Planen er eksempeldata.
 - **Sumro:** offentlig side var utilgjengelig (403 ved tilkobling). Avstemmingsflyten bygger på eksisterende materiale. Fargene er foreløpige og må sammenlignes med appen når tilgang finnes.
@@ -23,3 +23,15 @@ Siden beholder blåtrykket, frisbeetegningen, kastet og prosjektoppsettet. Demoe
 ## Utførte kontroller
 
 Responsive visninger ved 320, 390, 768 og 1440 px; ingen horisontal overflyt. Kontroller av feil/riktig bilag og angre, pasientsvar, dobbel billettskanning og nullstilling, tidslinjer, søk og tomt søkeresultat, tastatur på slider, Birdie ved bunnen og redusert bevegelse. Ingen JavaScript-feil i nettleseren.
+
+## Sammenhengende produktflyter
+
+- Sveiv: arrangementsoversikt, søkbart medlemsutdrag, vaktliste med tildeling/frigivelse, kontingent og en beskjed til riktig mottakergruppe. Endringer vises på tvers av fanene. Meldinger forhåndsvises lokalt; ingenting sendes.
+- Medro: valgt avtale, pasientsvar, redigerbart eksempelnotat og markering som signert. Tellere oppdateres på tvers av visningene. Dette er ikke ekte journalføring eller en elektronisk signatur.
+- Kraft: illustrert eksempelregion med valgbare anlegg og tre vær-/forbruksscenarioer. Nettkapasitet begrenser levert effekt selv om produksjonen er stor nok. En forenklet demonstrasjon, ikke spillets faktiske modell.
+- Heat Planner: separate komfortvalg for stue og bad, oppdaterte kurver og begrunnelse per time.
+- Landskapshistorie: sammenheng mellom kapittelvalg, tidsskyver, lag i landskapet og forklaring.
+- Recall: typefilter, tekstsøk, oppsett og andre elementer fra samme prosjekt. Fortsatt helt uten lyd.
+- Alle miniatyrene kan åpnes i en tastaturtilgjengelig dialog. Samme tilstand beholdes når den lukkes; fokus returnerer til knappen som åpnet den.
+
+Gjenta kontrollene med `tests/demos.cjs` mens den lokale serveren kjører. Se README for avhengigheter.

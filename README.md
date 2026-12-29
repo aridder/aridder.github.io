@@ -12,3 +12,13 @@ python3 -m http.server 3000
 ```
 
 Åpne <http://localhost:3000>. Designgrunnlag, avgrensninger og forslag til videre forbedringer finnes i [DESIGN-NOTES.md](DESIGN-NOTES.md).
+
+## Nettleserkontroll
+
+Kontrollen bruker Node.js, Playwright og Chromium. Med disse installert, og serveren over i gang:
+
+```bash
+node tests/demos.cjs
+```
+
+Bruk `CHROMIUM_PATH=/usr/bin/chromium` hvis du vil bruke systemets Chromium. `DEMO_URL` kan peke på en annen lokal server. Valgfri `DEMO_CAPTURES` angir hvor skjermbilder skal lagres. Testene kontrollerer arbeidsflytene, feiltilstander, tilstand mellom visninger, modal og tastatur, mobilbredder, birdie og redusert bevegelse.
