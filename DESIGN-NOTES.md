@@ -35,3 +35,7 @@ Responsive visninger ved 320, 390, 768 og 1440 px; ingen horisontal overflyt. Ko
 - Alle miniatyrene kan åpnes i en tastaturtilgjengelig dialog. Samme tilstand beholdes når den lukkes; fokus returnerer til knappen som åpnet den.
 
 Gjenta kontrollene med `tests/demos.cjs` mens den lokale serveren kjører. Se README for avhengigheter.
+
+## Varmere ramme og ID Studio
+
+Beholder layout og typografi, med varmere blå bunn, kremfarget tekst og statiske, organiske konturer. Ingen nye bevegelseseffekter. ID Studio bruker lilla og lyse flater inspirert av den offentlige forsiden på studio.kantega.id; arbeidsflaten er en illustrasjon, ikke en kopi av det innloggede produktet. Fiktivt bevis kan opprettes, utstedes, kontrolleres og trekkes tilbake lokalt, uten ekte identitetskontroll eller utstedelse.

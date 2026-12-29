@@ -8,11 +8,11 @@
 <meta property="og:title" content="Asbjørn Riddervold">
 <meta property="og:description" content="Asbjørn Riddervold. Jobber i Kantega med ID Studio og lager egne prosjekter på fritida.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#0d355c">
+<meta name="theme-color" content="#253344">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d355c'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ffd23f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%230d355c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400..700&family=Baloo+2:wght@600&family=Rubik:wght@400;600&family=Inter:wght@400;600&family=Cormorant+Garamond:wght@500&family=Hanken+Grotesk:wght@400;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400..700&family=Baloo+2:wght@600&family=Rubik:wght@400;600&family=Inter:wght@400;600&family=Source+Sans+3:wght@400;600&family=Cormorant+Garamond:wght@500&family=Hanken+Grotesk:wght@400;600&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0d355c;--dyp:#082a4b;--ink:#f2f6f1;--soft:#b3cbdd;--line:#f2f6f159;--sol:#ffd23f}
 *{box-sizing:border-box;min-width:0}
@@ -34,6 +34,12 @@ main>section,footer{padding-block:clamp(56px,8vw,112px)}
 .inner{max-width:1120px;margin-inline:auto}
 #bane{position:absolute;top:0;left:0;z-index:0;pointer-events:none}
 #bane path{fill:none;stroke-linecap:round}
+#kast-skive{position:fixed;inset:0;z-index:3;width:100%;height:100%;pointer-events:none;overflow:hidden}
+#skive{filter:drop-shadow(0 1px 3px #082a4bcc)}
+.demo-open #kast-skive{visibility:hidden}
+#kast-valg{font:inherit;font-size:12px;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:4px;padding:6px 10px;min-height:36px;cursor:pointer}
+#kast-valg:hover{border-color:var(--sol)}
+.tegning figcaption{flex-wrap:wrap}
 
 header{overflow-x:clip;padding-block:clamp(36px,5vw,72px) clamp(56px,8vw,112px)}
 .topp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -145,7 +151,8 @@ dd a{display:inline-block;padding-block:6px}
 </head>
 <body>
 <a class="skip-link" href="#prosjekter">Hopp til prosjektene</a>
-<svg id="bane" aria-hidden="true"><path id="bane-alt" stroke="#f2f6f159" stroke-width="1.6" stroke-dasharray="1 8"/><path id="bane-flydd" stroke="#ffd23f" stroke-width="2"/><g id="skive" hidden><circle r="10" fill="#ffd23f"/><circle r="6.5" fill="none" stroke="#0d355c" stroke-width="1"/></g></svg>
+<svg id="bane" aria-hidden="true"><path id="bane-alt" stroke="#f2f6f159" stroke-width="1.6" stroke-dasharray="1 8"/><path id="bane-flydd" stroke="#ffd23f" stroke-width="2"/></svg>
+<svg id="kast-skive" aria-hidden="true"><g id="skive" hidden><circle r="12" fill="#ffd23f" stroke="#f2f6f1" stroke-width="1.5"/><circle r="8" fill="none" stroke="#0d355c" stroke-width="1.2"/></g></svg>
 
 <header>
   <div class="inner topp">
@@ -179,7 +186,7 @@ dd a{display:inline-block;padding-block:6px}
         <path class="hvit" stroke-width=".9" d="M354 104l52-46h96"/>
         <text x="410" y="50">Tåler trær.</text>
       </svg>
-      <figcaption><i id="tee"></i>Bla nedover for å kaste.</figcaption>
+      <figcaption><i id="tee"></i><span id="kast-hint">Bla nedover for å kaste.</span><button id="kast-valg" type="button" aria-pressed="true" hidden>Pause kastet</button></figcaption>
     </figure>
   </div>
 </header>
@@ -189,9 +196,27 @@ dd a{display:inline-block;padding-block:6px}
     <div class="inner">
       <h2>Litt om meg</h2>
       <ol class="merk">
-        <li><h3>På jobb</h3><p>I <a href="https://www.kantega.no/">Kantega</a> jobber jeg blant annet med <a href="https://studio.kantega.id/">ID Studio</a>, en plattform for å lage, utstede og verifisere digitale bevis. Prosjektene under er mine egne.</p></li>
-        <li><h3>Utenom</h3><p>Jeg liker frisbee, natur og å forstå mer av samfunnet rundt meg. Det dukker gjerne opp en idé til noe jeg har lyst til å lage også.</p></li>
+        <li><h3>På jobb</h3><p>Jeg er glad for å være en del av <a href="https://www.kantega.no/">Kantega</a>. Det betyr mye å ha gode folk rundt seg å tenke høyt med, lære av og lage ting sammen med. Her jobber jeg blant annet med <a href="https://studio.kantega.id/">ID Studio</a> og digitale bevis som kan brukes på tvers av tjenester.</p></li>
+        <li><h3>Bak prosjektene</h3><p>Jeg har lett for å bli oppslukt av en idé. Da liker jeg å prøve meg fram og finne ut om det faktisk er noe i den. Det fineste er når noe jeg har laget blir nyttig for noen andre.</p></li>
       </ol>
+      <div class="studio-showcase">
+        <div class="studio-intro"><span class="work-label">En del av jobben min i Kantega</span><h3>ID Studio</h3><p>Hvordan kan vi dele det vi trenger å vite om hverandre, på en trygg og enkel måte?</p><p>ID Studio gjør det mulig å lage, utstede og kontrollere digitale bevis. Det treffer noe jeg er opptatt av: tjenester som fungerer bedre sammen, og som gjør hverdagen litt enklere.</p><a href="https://studio.kantega.id/">Bli kjent med ID Studio</a></div>
+        <div class="demo studio-demo" role="group" aria-label="ID Studio, illustrert demo">
+          <div class="demo-top"><b><span class="studio-mark" aria-hidden="true">id</span> Studio</b><button class="expand-demo" data-expand aria-label="Utvid ID Studio-demoen">Utvid</button></div>
+          <div class="studio-heading"><small>EKSEMPELROM / DIGITALT BEVIS</small><strong>Fra en opplysning til et bevis.</strong></div>
+          <div class="demo-tabs" aria-label="Bevisets livsløp"><button data-studio-step="create" aria-pressed="true">1 · Lag</button><button data-studio-step="issue" aria-pressed="false">2 · Utsted</button><button data-studio-step="check" aria-pressed="false">3 · Kontroller</button></div>
+          <div class="studio-workspace">
+            <div class="studio-controls">
+              <div data-studio-pane="create"><label class="demo-label" for="studio-type">Hva vil du lage?</label><select id="studio-type"><option>Medlemsbevis</option><option>Deltakerbevis</option></select><p>Velg et bevis. Forhåndsvisningen viser opplysningene som følger med.</p><button id="studio-next">Videre til utstedelse</button></div>
+              <div data-studio-pane="issue" hidden><strong>Gi beviset til Ada</strong><p>Eksempelforeningen er utsteder. Ada Solheim er mottaker.</p><button id="studio-issue">Utsted eksempelbevis</button></div>
+              <div data-studio-pane="check" hidden><strong>Kan beviset brukes?</strong><p>Prøv kontrollen før og etter at beviset trekkes tilbake.</p><button id="studio-check">Prøv en kontroll</button><button id="studio-revoke" class="quiet" disabled>Trekk tilbake</button></div>
+            </div>
+            <div class="studio-credential"><div class="credential-top"><span>Eksempelforeningen</span><span aria-hidden="true">✳︎</span></div><strong id="studio-title">Medlemsbevis</strong><span class="credential-person">Ada Solheim</span><div class="credential-bottom"><span>Digitalt bevis · Eksempel</span><b id="studio-status">Utkast</b></div></div>
+          </div>
+          <p class="demo-feedback" id="studio-feedback" role="status">Velg type og følg beviset fra utkast til kontroll.</p>
+          <div class="demo-actions"><small>Illustrert flyt. Ingen ekte bevis utstedes eller kontrolleres.</small><button id="studio-reset" class="quiet">Start på nytt</button></div>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -338,6 +363,9 @@ dd a{display:inline-block;padding-block:6px}
   {
     const alt = $('bane-alt'), flydd = $('bane-flydd'), skive = $('skive');
     let lengde = 0, start = 0, slutt = 0;
+    const motion = matchMedia('(prefers-reduced-motion: reduce)');
+    let movementOverride = null;
+    const moving = () => movementOverride ?? !motion.matches;
     const midt = el => { const r = el.getBoundingClientRect(); return [r.left + r.width / 2 + scrollX, r.top + r.height / 2 + scrollY]; };
     const fly = () => {
       if (!lengde) return;
@@ -347,16 +375,18 @@ dd a{display:inline-block;padding-block:6px}
       const mal = Math.max(start, scrollY + v0 + (v1 - v0) * p);
       let a = 0, b = lengde;
       for (let i = 0; i < 20; i++) { const m = (a + b) / 2; alt.getPointAtLength(m).y < mal ? a = m : b = m; }
-      const pt = alt.getPointAtLength(a);
-      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      skive.style.display = reduced ? 'none' : '';
-      flydd.style.display = reduced ? 'none' : '';
-      if (p >= .999 && !$('birdie').classList.contains('landed')) {
+      const moves = moving();
+      const pt = alt.getPointAtLength(moves ? a : 0);
+      flydd.style.display = moves ? '' : 'none';
+      $('kast-valg').textContent = moves ? 'Pause kastet' : 'Vis kastet';
+      $('kast-valg').setAttribute('aria-pressed', String(moves));
+      $('kast-hint').textContent = moves ? 'Bla nedover for å kaste.' : 'Kastet er pauset.';
+      if (moves && p >= .999 && !document.querySelector('dialog[open]') && !$('birdie').classList.contains('landed')) {
         $('birdie').classList.add('landed');
         $('birdie').setAttribute('aria-hidden', 'false');
         $('birdie-announcement').textContent = 'Birdie! Ett under par. Disken er i kurven.';
       }
-      skive.setAttribute('transform', `translate(${pt.x} ${pt.y})`);
+      skive.setAttribute('transform', `translate(${pt.x - scrollX} ${pt.y - scrollY})`);
       flydd.style.strokeDasharray = `${a} ${lengde + 10}`;
     };
     const tegn = () => {
@@ -380,15 +410,18 @@ dd a{display:inline-block;padding-block:6px}
       alt.setAttribute('d', d);
       flydd.setAttribute('d', d);
       lengde = alt.getTotalLength(); start = sy; slutt = ey;
-      skive.children[0].setAttribute('r', B < 760 ? 7 : 10);
-      skive.children[1].setAttribute('r', B < 760 ? 4.5 : 6.5);
+      skive.children[0].setAttribute('r', B < 760 ? 9 : 12);
+      skive.children[1].setAttribute('r', B < 760 ? 6 : 8);
       skive.removeAttribute('hidden');
       fly();
     };
     const snart = f => { let venter = 0; return () => { if (!venter) venter = requestAnimationFrame(() => { venter = 0; f(); }); }; };
     new ResizeObserver(snart(tegn)).observe(document.body);
     addEventListener('scroll', snart(fly), { passive: true });
-    matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', fly);
+    motion.addEventListener('change', fly);
+    $('kast-valg').hidden = false;
+    $('kast-valg').addEventListener('click', () => { movementOverride = !moving(); fly(); });
+    addEventListener('resize', snart(tegn));
     tegn();
   }
 

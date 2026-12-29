@@ -16,6 +16,18 @@
  dialog.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
  dialog.addEventListener('close',()=>{if(activeDemo){activeDemo.classList.remove('expanded');placeholder.replaceWith(activeDemo);activeDemo=null;}document.body.classList.remove('demo-open');returnFocus?.focus({preventScroll:true});});
 
+ // ID Studio: local illustrative lifecycle; no identity or cryptographic operations.
+ let studioState='draft';
+ function studioStep(step){pressed('[data-studio-step]','studioStep',step);all('[data-studio-pane]').forEach(p=>p.hidden=p.dataset.studioPane!==step);}
+ function studioRender(){document.querySelector('.studio-demo').dataset.state=studioState;text('studio-title',$('studio-type').value);text('studio-status',{draft:'Utkast',issued:'Utstedt',revoked:'Tilbaketrukket'}[studioState]);$('studio-type').disabled=studioState!=='draft';$('studio-issue').disabled=studioState!=='draft';$('studio-revoke').disabled=studioState!=='issued';}
+ all('[data-studio-step]').forEach(b=>b.addEventListener('click',()=>studioStep(b.dataset.studioStep)));
+ $('studio-type').addEventListener('change',studioRender);
+ $('studio-next').addEventListener('click',()=>studioStep('issue'));
+ $('studio-issue').addEventListener('click',()=>{studioState='issued';studioRender();studioStep('check');text('studio-feedback','Eksempelbeviset er utstedt til Ada. Prøv nå en kontroll.');});
+ $('studio-check').addEventListener('click',()=>text('studio-feedback',studioState==='issued'?'Simulert kontroll: Beviset er utstedt og ikke trukket tilbake. Ada kan bruke det.':studioState==='revoked'?'Simulert kontroll: Beviset er trukket tilbake og kan ikke lenger brukes.':'Simulert kontroll: Dette er et utkast. Utsted eksempelbeviset først.'));
+ $('studio-revoke').addEventListener('click',()=>{studioState='revoked';studioRender();text('studio-feedback','Eksempelbeviset er trukket tilbake. Prøv kontrollen igjen.');});
+ $('studio-reset').addEventListener('click',()=>{studioState='draft';$('studio-type').value='Medlemsbevis';studioRender();studioStep('create');text('studio-feedback','Velg type og følg beviset fra utkast til kontroll.');});studioRender();
+
  // Kraft: a deliberately small fictional system, with generation AND a grid limit.
  const built=new Set();let scenario='winter';
  const scenarios={winter:{name:'−8 °C · Høyt forbruk',need:100,wind:34,solar:4},summer:{name:'19 °C · Sol og lavere forbruk',need:78,wind:12,solar:38},calm:{name:'2 °C · Lite vind',need:90,wind:2,solar:10}};

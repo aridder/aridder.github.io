@@ -1,0 +1,21 @@
+const {chromium}=require('playwright');
+const assert=require('node:assert/strict');
+(async()=>{
+ const browser=await chromium.launch({headless:true,...(process.env.CHROMIUM_PATH?{executablePath:process.env.CHROMIUM_PATH}:{}),args:['--no-sandbox']});
+ const page=await browser.newPage();const errors=[];page.on('pageerror',e=>errors.push(e.message));
+ for(const width of [390,1440]){
+  await page.setViewportSize({width,height:900});await page.emulateMedia({reducedMotion:'no-preference'});await page.goto(process.env.DEMO_URL||'http://127.0.0.1:3000');
+  let previous=null;
+  for(const progress of [.15,.4,.8,1]){
+   await page.evaluate(p=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*p),progress);await page.waitForTimeout(100);
+   const disc=await page.locator('#skive').boundingBox();assert.ok(disc.x>=0&&disc.x+disc.width<=width,`disc horizontal ${width}/${progress}`);assert.ok(disc.y>=0&&disc.y+disc.height<=900,`disc vertical ${width}/${progress}`);
+   const position=await page.locator('#skive').getAttribute('transform');assert.notEqual(position,previous);previous=position;
+  }
+  assert.equal(await page.locator('#birdie').getAttribute('aria-hidden'),'false');
+  // Reduced motion leaves a static disc at the tee, and an explicit opt-in enables flight.
+  await page.emulateMedia({reducedMotion:'reduce'});await page.reload();assert.equal(await page.locator('#kast-valg').getAttribute('aria-pressed'),'false');assert.notEqual(await page.locator('#skive').evaluate(e=>getComputedStyle(e).display),'none');
+  await page.locator('#kast-valg').click();assert.equal(await page.locator('#kast-valg').getAttribute('aria-pressed'),'true');await page.evaluate(()=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*.5));await page.waitForTimeout(100);const disc=await page.locator('#skive').boundingBox();assert.ok(disc.y>=0&&disc.y<900);
+  assert.doesNotMatch(await page.locator('.om').innerText(),/Jeg liker frisbee/);console.log(width,'scroll, visible disc, reduced motion, explicit opt-in and birdie passed');
+ }
+ assert.deepEqual(errors,[]);await browser.close();
+})();
