@@ -57,3 +57,7 @@ Kortet ned prosjekttekstene og ID Studio-introduksjonen. «Bak prosjektene» sie
 Åpningsillustrasjonen beholder frisbeen og høydekurvene, men fjerner mållinjer, snitt, tekniske merkelapper og teksten rundt skiven. En liten skog erstatter snittet. Banen har nå 21 trær, et svakt spor etter disken og en kort bevegelse i trekronene ved passering. Redusert bevegelse slår av de ekstra effektene; frisbeen følger fortsatt scrollen.
 
 Frisbeen i åpningen er deretter gitt skrå vinkel, en synlig støpt kant, lys på overflaten og en svak skygge. AR-monogrammet og navnet står som et trykk på selve disken.
+
+## Personlig bilde
+
+Bildet ved «Litt om meg» er hentet fra iCloud-albumet brukeren delte. Brukerens foto er beholdt uten beskjæring eller generative endringer. To eksisterende JPEG-størrelser fra albumet brukes med srcset, faste dimensjoner og lazy loading. Filene lagres i assets, slik at nettsiden ikke avhenger av den tidsbegrensede albumlenken.
