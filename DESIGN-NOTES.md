@@ -39,3 +39,13 @@ Gjenta kontrollene med `tests/demos.cjs` mens den lokale serveren kjører. Se RE
 ## Varmere ramme og ID Studio
 
 Beholder layout og typografi, med varmere blå bunn, kremfarget tekst og statiske, organiske konturer. Ingen nye bevegelseseffekter. ID Studio bruker lilla og lyse flater inspirert av den offentlige forsiden på studio.kantega.id; arbeidsflaten er en illustrasjon, ikke en kopi av det innloggede produktet. Fiktivt bevis kan opprettes, utstedes, kontrolleres og trekkes tilbake lokalt, uten ekte identitetskontroll eller utstedelse.
+
+## ID Studio, samfunnsnytte og hull 11
+
+Kilder: https://kantega.id/, https://kantega.id/produkter/studio og https://kantega.id/laer-mer/digitale-lommeboker. EUs beskrivelse av lommeboken: https://ec.europa.eu/digital-building-blocks/sites/display/EUDIGITALIDENTITYWALLET/What+is+the+wallet. Formuleringen er at EU-landene skal tilby lommeboken, ikke at alle blir pålagt å bruke den. Den personlige motivasjonen bygger på Asbjørns egne ønsker i samtalen.
+
+ID Studio-demoen viser bevismal, tilbud, mottak i en illustrert lommebok, forespørsel, godkjenning/avslag, begrenset deling og tilbaketrekking. Student- og medlemsbevis bruker fiktive aktører. Dette er lokal UI-tilstand, ingen ekte utstedelse eller kryptografisk verifisering. Demoen er inspirert av den offentlige produktbeskrivelsen, ikke fremstilt som skjermbilder fra den ekte arbeidsflaten.
+
+Prosjekttekstene forklarer problemene Asbjørn ønsker å bidra til å løse. Kraft viser kvalitative avveininger om produksjon, natur og nett sammen med det forenklede talleksemplet.
+
+Frisbeen følger alltid brukerens scrolling. Ingen av/på-knapp. Trær ligger i mellomrommene ved seksjonsgrensene. Ved kurven på hull 11 viser scorekortet par 3, 2 kast og birdie −1. Publikum løfter armene og gjør tre korte hopp; hoppene slås av ved redusert bevegelse.

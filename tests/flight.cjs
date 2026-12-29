@@ -12,10 +12,11 @@ const assert=require('node:assert/strict');
    const position=await page.locator('#skive').getAttribute('transform');assert.notEqual(position,previous);previous=position;
   }
   assert.equal(await page.locator('#birdie').getAttribute('aria-hidden'),'false');
-  // Reduced motion leaves a static disc at the tee, and an explicit opt-in enables flight.
-  await page.emulateMedia({reducedMotion:'reduce'});await page.reload();assert.equal(await page.locator('#kast-valg').getAttribute('aria-pressed'),'false');assert.notEqual(await page.locator('#skive').evaluate(e=>getComputedStyle(e).display),'none');
-  await page.locator('#kast-valg').click();assert.equal(await page.locator('#kast-valg').getAttribute('aria-pressed'),'true');await page.evaluate(()=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*.5));await page.waitForTimeout(100);const disc=await page.locator('#skive').boundingBox();assert.ok(disc.y>=0&&disc.y<900);
-  assert.doesNotMatch(await page.locator('.om').innerText(),/Jeg liker frisbee/);console.log(width,'scroll, visible disc, reduced motion, explicit opt-in and birdie passed');
+  // The disc follows scrolling without controls; reduced motion suppresses cheering animation.
+  await page.emulateMedia({reducedMotion:'reduce'});await page.reload();assert.equal(await page.locator('#kast-valg').count(),0);assert.notEqual(await page.locator('#skive').evaluate(e=>getComputedStyle(e).display),'none');
+  await page.evaluate(()=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*.5));await page.waitForTimeout(100);const disc=await page.locator('#skive').boundingBox();assert.ok(disc.y>=0&&disc.y<900);
+  await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await page.waitForTimeout(100);assert.equal(await page.locator('.friend').first().evaluate(e=>getComputedStyle(e).animationName),'none');assert.match(await page.locator('#birdie').innerText(),/11/);assert.doesNotMatch(await page.locator('#birdie').innerText(),/Den satt/);assert.equal(await page.locator('.course-tree').count(),9);
+  assert.doesNotMatch(await page.locator('.om').innerText(),/Jeg liker frisbee/);console.log(width,'visible disc, trees, hole 11, cheering and reduced motion passed');
  }
  assert.deepEqual(errors,[]);await browser.close();
 })();
