@@ -8,7 +8,7 @@
 <meta property="og:title" content="Asbjørn Riddervold">
 <meta property="og:description" content="Problemløser i Kantega og i hverdagen. Finner også løsninger på artige ting som ikke nødvendigvis er et problem.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23dc9a78' d='M5 28c-4 0-4-24 11-24s15 24 11 24z'/%3E%3Cg fill='none' stroke='%2335273d' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 15v1M20 15v1M12 21q4 4 8 0'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='148 84 134 144'%3E%3Cpath fill='%23e3a27e' d='M166 152l2-58 32 26h30l32-26 2 58c4 40-18 66-49 66s-53-26-49-66z'/%3E%3Cg fill='%2335273d'%3E%3Ccircle cx='196' cy='160' r='8'/%3E%3Ccircle cx='234' cy='160' r='8'/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..500,100&family=Nunito:wght@400..700&display=swap">
@@ -26,30 +26,32 @@ p{margin:0;text-wrap:pretty}
 a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}
 a:focus-visible{outline:2px solid currentColor;outline-offset:6px;border-radius:12px}
 svg{display:block;width:100%;height:auto;overflow:visible}
-header>.inner,.scene,main>section,footer{padding-inline:max(6vw,20px)}
+header,main>section,footer{padding-inline:max(6vw,20px)}
 .inner{max-width:1120px;margin-inline:auto}
 
-header{display:grid;grid-template-rows:1fr auto;min-height:min(100svh,800px)}
-header>.inner{width:100%;max-width:none;align-self:center;padding-block:clamp(48px,7vw,80px) 40px}
-header>.inner>div{max-width:1120px;margin-inline:auto}
-h1{font-size:clamp(42px,6vw,76px)}
+header{padding-block:clamp(40px,6vw,72px) clamp(32px,4vw,56px)}
+header>.inner{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,5vw,72px);align-items:center}
+h1{font-size:clamp(42px,5.4vw,70px)}
 .lead{font-size:clamp(19px,1.8vw,22px);line-height:1.5;margin-top:20px;max-width:31em}
 .lead+.lead{margin-top:8px;color:var(--soft)}
 
-.scene{--floor:128px;color:var(--on);background:linear-gradient(to top,var(--ground) var(--floor),transparent 0)}
-.scene>div{max-width:1120px;margin-inline:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,4vw,64px)}
-.scene button{display:grid;grid-template-rows:auto 88px;padding:0;border:0;background:none;color:inherit;font:600 clamp(14px,1.5vw,18px)/1.25 Nunito,ui-rounded,system-ui,sans-serif;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.scene button span{align-self:center;text-wrap:balance}
-.scene button:focus-visible{outline:2px solid var(--on);outline-offset:4px;border-radius:14px}
-.scene svg{max-width:220px;margin-inline:auto;transition:transform .25s ease-out}
-.scene button:hover svg{transform:translateY(-4px)}
-.scene .kos,.scene .glad .stein{display:none}
-.scene .glad .kos{display:inline}
-.strek{fill:none;stroke:#35273d;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
-.hint{min-height:44px;margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-weight:600}
-.hint button{font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;cursor:pointer}
+.boks{display:block;width:100%;padding:0;border:0;background:none;color:inherit;font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.boks:focus-visible{outline:2px solid var(--accent);outline-offset:6px;border-radius:24px}
+.boks svg{overflow:hidden}
+.boks g{transform-box:view-box}
+#lokk{transform-origin:84px 192px}
+#pote{transform-origin:290px 200px;transform:rotate(-30deg)}
+#hode{transform:translateY(108px)}
+#spak{transform-origin:362px 178px;transform:rotate(28deg);transition:transform .12s ease-out}
+#lys{opacity:0}
+.boks[aria-pressed=true] #lys{opacity:1}
+.boks[aria-pressed=true] #spak{transform:rotate(-28deg)}
+.boks[aria-pressed=true] #paere{fill:#ffd98a}
+.sover .oye{display:none}.boks:not(.sover) .lukket{display:none}
+.strek{fill:none;stroke:#35273d;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.stilling{text-align:center;font-weight:600;min-height:28px;margin-top:8px}
 
-section{padding-block:clamp(64px,9vw,120px)}
+section{padding-block:clamp(48px,6vw,84px)}
 .big{font:400 clamp(25px,3vw,36px)/1.32 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;letter-spacing:-.012em;max-width:25em}
 .big~p{font-size:19px;color:var(--soft);max-width:35em;margin-top:24px}
 .big~p+p{margin-top:12px}
@@ -100,10 +102,10 @@ input[type=search]{width:100%;height:46px;font:inherit;color:var(--ink);backgrou
 .hits{display:grid;gap:4px;align-content:start;min-height:158px}
 .hits .row{padding:6px 4px}
 
-.how{background:var(--ground);color:var(--on)}
+.how{background:var(--tint)}
 .how .inner{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px clamp(32px,8vw,110px)}
 .how p{font-size:19px;max-width:33em}
-.how p+p{margin-top:16px;color:var(--on-soft)}
+.how p+p{margin-top:16px;color:var(--soft)}
 
 footer{padding-block:clamp(64px,8vw,110px)}
 dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:space-between;gap:24px;margin:32px 0 0}
@@ -117,9 +119,7 @@ dd a{display:inline-block;padding-block:8px}
   .ticket{grid-template-columns:minmax(0,1fr) 88px}.ticket>div{padding:16px 14px}.ticket b{font-size:20px}.ticket .qr svg{width:60px}
 }
 @media(max-width:760px){
-  header{min-height:min(100svh,680px)}
-  .scene{--floor:104px}
-  .list,.more,.how .inner,dl{grid-template-columns:minmax(0,1fr)}
+  header>.inner,.list,.more,.how .inner,dl{grid-template-columns:minmax(0,1fr)}
   dl{gap:14px}
   .ui,.more .ui{min-height:0;padding:20px 16px}
   .list,.more{gap:40px}
@@ -131,58 +131,58 @@ dd a{display:inline-block;padding-block:8px}
 <body>
 
 <header>
-  <div class="inner"><div>
-    <h1>Asbjørn Riddervold</h1>
-    <p class="lead">Problemløser i Kantega og i hverdagen.</p>
-    <p class="lead">Jeg prøver å løse problemer, men liker også å finne løsninger på artige ting som ikke nødvendigvis er et problem.</p>
-    <p class="hint"><span id="hint" aria-live="polite">Trykk på en bekymring.</span><button id="igjen" hidden>Finn på nye</button></p>
-  </div></div>
-  <div class="scene"><div>
-    <button type="button">
-      <svg viewBox="0 0 200 186" aria-hidden="true"><defs>
-          <linearGradient id="peach" x2=".7" y2="1"><stop stop-color="#f3c3a4"/><stop offset="1" stop-color="#dc9a78"/></linearGradient>
-          <linearGradient id="clay" x2=".7" y2="1"><stop stop-color="#cf8468"/><stop offset="1" stop-color="#ad614b"/></linearGradient>
-          <linearGradient id="rose" x2=".7" y2="1"><stop stop-color="#e8b3b3"/><stop offset="1" stop-color="#c98a90"/></linearGradient>
-          <linearGradient id="cream" x2=".7" y2="1"><stop stop-color="#fff8ef"/><stop offset="1" stop-color="#ecd5c1"/></linearGradient>
-        <linearGradient id="sten" x2=".7" y2="1"><stop stop-color="#b9a5b6"/><stop offset="1" stop-color="#8d7690"/></linearGradient></defs>
-        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
-        <g class="stein"><path transform="translate(100 179) scale(1 1) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
-        <g class="kos"><path d="M140 104h14c26 0 26 44 0 44h-14" fill="none" stroke="#dc9a78" stroke-width="13"/><path class="strek" style="stroke:#c9a9a0" d="M78 58c-9-10 9-16 0-28M112 58c-9-10 9-16 0-28"/><rect x="46" y="76" width="98" height="103" rx="20" fill="url(#peach)"/><ellipse cx="95" cy="82" rx="42" ry="10" fill="#7a4636"/><rect x="78" y="70" width="22" height="15" rx="6" fill="#fff8ef"/><path class="strek" d="M75 122v3M115 122v3M82 137q13 12 26 0"/></g>
-      </svg><span>Er ovnen av?</span></button>
-    <button type="button">
-      <svg viewBox="0 0 200 186" aria-hidden="true">
-        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
-        <g class="stein"><path transform="translate(100 179) scale(.84 1.22) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
-        <g class="kos"><path fill="url(#peach)" d="M44 179c-24 0-28-24-22-48 8-34 40-54 78-54s70 20 78 54c6 24 2 48-22 48z"/><path fill="none" stroke="#a65c42" stroke-width="8" stroke-linecap="round" d="M100 104c-8 2-10-8 0-10 16-2 24 14 8 22-24 10-52-2-46-20 8-18 58-18 78 2"/><g fill="#fff8ef"><circle cx="54" cy="118" r="4"/><circle cx="142" cy="122" r="4"/><circle cx="96" cy="85" r="4"/><circle cx="40" cy="148" r="4"/><circle cx="160" cy="150" r="4"/></g><path class="strek" d="M80 142v3M120 142v3M87 157q13 12 26 0"/></g>
-      </svg><span>Svarte jeg på mailen?</span></button>
-    <button type="button">
-      <svg viewBox="0 0 200 186" aria-hidden="true">
-        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
-        <g class="stein"><path transform="translate(100 179) scale(1.04 .82) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
-        <g class="kos"><path fill="none" stroke="#ad614b" stroke-width="15" stroke-linecap="round" d="M160 168c30-6 26-44 8-52"/><path fill="url(#clay)" d="M44 179c-16 0-18-20-14-40 6-26 34-36 72-36 44 0 68 22 68 54 0 16-6 22-18 22z"/><path fill="url(#clay)" d="M32 108L36 58l26 18h28l26-18 4 50c2 26-18 42-44 42s-46-16-44-42z"/><path class="strek" style="stroke-width:3" d="M34 116l-18-4M35 126l-18 3M118 116l18-4M117 126l18 3"/><path class="strek" d="M56 102v3M96 102v3M63 117q13 12 26 0"/></g>
-      </svg><span>Hva blir det til middag?</span></button>
-    <button type="button">
-      <svg viewBox="0 0 200 186" aria-hidden="true">
-        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
-        <g class="stein"><path transform="translate(100 179) scale(.9 1.06) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
-        <g class="kos"><path fill="url(#rose)" d="M58 44h62v66c0 10 6 15 16 19l26 10c20 8 18 40-6 40H86c-18 0-28-12-28-28z"/><path fill="#fff8ef" d="M54 34h70c5 0 7 3 7 7v14c0 4-2 7-7 7H54c-5 0-7-3-7-7V41c0-4 2-7 7-7z"/><path fill="#ad614b" d="M58 72h62v10H58z"/><path fill="#fff8ef" d="M150 134l12 5c20 8 18 40-6 40h-10c12-12 14-30 4-45z"/><path class="strek" d="M69 108v3M109 108v3M76 123q13 12 26 0"/></g>
-      </svg><span>Er det mandag alt?</span></button>
-  </div></div>
+  <div class="inner">
+    <div>
+      <h1>Hei! Asbjørn Riddervold her.</h1>
+      <p class="lead">Problemløser i Kantega og i hverdagen.</p>
+      <p class="lead">Jeg liker også å finne løsninger på artige ting som ikke nødvendigvis er et problem.</p>
+    </div>
+    <div>
+      <button type="button" class="boks" id="boks" aria-pressed="false" aria-label="Lampe">
+        <svg viewBox="0 -24 500 374" aria-hidden="true">
+          <path id="lys" fill="#ffd98a" fill-opacity=".42" d="M404 88h64l32 250H300z"/>
+          <path d="M436 -24v76" stroke="var(--soft)" stroke-width="4"/>
+          <circle id="paere" cx="436" cy="88" r="15" fill="var(--mute)"/>
+          <path d="M412 50h48l18 40h-84z" fill="#c47258"/>
+          <ellipse cx="244" cy="334" rx="196" ry="9" fill="#35273d" opacity=".16"/>
+          <g id="pote">
+            <path d="M210 200A80 80 0 0 0 355.5 245.9" fill="none" stroke="#e3a27e" stroke-width="32"/>
+            <path d="M213 222l30-9M225 246l25-19M246 266l17-27" stroke="#c47258" stroke-width="7" stroke-linecap="round"/>
+            <ellipse cx="210" cy="194" rx="23" ry="21" fill="#fff3e6"/>
+            <path class="strek" style="stroke-width:3" d="M203 175v10M217 175v10"/>
+          </g>
+          <g id="hode">
+            <path fill="#e3a27e" d="M166 152l2-58 32 26h30l32-26 2 58c4 40-18 66-49 66s-53-26-49-66z"/>
+            <path fill="#c47258" d="M210 120h10v20h-10zM194 121h9v13h-9zM227 121h9v13h-9z"/>
+            <g class="oye"><circle cx="196" cy="160" r="6" fill="#35273d"/><circle cx="234" cy="160" r="6" fill="#35273d"/></g>
+            <path class="strek lukket" d="M187 160q9 8 18 0M225 160q9 8 18 0"/>
+            <path class="strek" style="stroke-width:3" d="M206 175q4 5 9 0q5 5 9 0M172 168l-24-4M173 176l-23 4M258 168l24-4M257 176l23 4"/>
+          </g>
+          <g id="spak"><path d="M362 178v-36" stroke="#66566b" stroke-width="9" stroke-linecap="round"/><circle cx="362" cy="139" r="12" fill="#c47258"/></g>
+          <rect x="336" y="170" width="52" height="16" rx="7" fill="#66566b"/>
+          <rect x="76" y="188" width="336" height="146" rx="20" fill="#9a7ba0"/>
+          <path d="M76 208c0-12 8-20 20-20h296c12 0 20 8 20 20z" fill="#84668b"/>
+          <rect x="322" y="180" width="98" height="18" rx="9" fill="#b99abd"/>
+          <g id="lokk"><rect x="68" y="180" width="252" height="18" rx="9" fill="#b99abd"/></g>
+        </svg>
+      </button>
+      <p class="stilling" id="stilling" role="status">Skru på lampa, da vel.</p>
+    </div>
+  </div>
 </header>
 
 <main>
   <section>
     <div class="inner">
-      <p class="big">Jeg begynte på informatikk fordi jeg har en haug av ideer. Noen har jeg mer tro på enn andre, men alle kan kanskje være til nytte for noen, eller gjøre verden litt morsommere eller mer effektiv.</p>
-      <p>Til daglig koser jeg meg i Kantega, der jeg arbeider med ID studio og andre viktige ting.</p>
-      <p>Jeg ønsker meg en verden 2.0 der alle koser seg mer og bekymrer seg mindre.</p>
+      <p class="big">Jeg begynte på informatikk fordi jeg har en haug av ideer. Noen har jeg mer tro på enn andre.</p>
+      <p>Til daglig koser jeg meg i Kantega med ID studio og andre viktige ting. Målet er en verden 2.0 der alle koser seg mer og bekymrer seg mindre.</p>
     </div>
   </section>
 
   <section class="work">
     <div class="inner">
       <h2>Ting jeg lager</h2>
-      <p class="note">Små smakebiter, og flere av dem kan prøves. Navn og tall er oppdiktet.</p>
+      <p class="note">Trykk i vei. Navn og tall er bare på liksom.</p>
       <div class="list">
         <article id="p-medro">
           <div class="ui">
@@ -257,8 +257,8 @@ dd a{display:inline-block;padding-block:8px}
     <div class="inner">
       <h2>Slik lager jeg det</h2>
       <div>
-        <p>Jeg lager alle tingene mine med et ganske komplekst oppsett av AI-agenter. De planlegger, bygger, tester og ser over hverandres arbeid, og faste sperrer stopper det som ikke holder mål.</p>
-        <p>Det gjør det enkelt å utforske nye ideer trygt. Jeg kan prøve noe, se om det er liv laga, og legge det bort igjen uten at noe annet går i stykker. De viktige avgjørelsene tar jeg selv.</p>
+        <p>Jeg har ideene. Så har jeg et ganske komplekst oppsett av AI-agenter som planlegger, bygger, tester og sjekker hverandre.</p>
+        <p>Da kan jeg trygt prøve noe nytt, og legge det bort igjen hvis det var en dårlig idé. De viktige avgjørelsene tar jeg selv.</p>
       </div>
     </div>
   </section>
@@ -278,38 +278,51 @@ dd a{display:inline-block;padding-block:8px}
 {
   const $ = id => document.getElementById(id);
 
-  // Toppen: bekymringer blir til kos
-  const runder = [
-    [['Er ovnen av?', 'Kakao'], ['Svarte jeg på mailen?', 'Kanelbolle'], ['Hva blir det til middag?', 'Katt på fanget'], ['Er det mandag alt?', 'Ullsokker']],
-    [['Hvor la jeg nøklene?', 'Mer kakao'], ['Burde jeg løpt en tur?', 'Bolle nummer to'], ['Hva betydde den «ok»-en?', 'Katten sover'], ['Skulle jeg hatt paraply?', 'Tørre sokker']],
-    [['Er passet gått ut?', 'Kakao med krem'], ['Hva het han igjen?', 'Bolle til deling'], ['Lagret jeg dokumentet?', 'Katten maler'], ['Hva er det som lukter?', 'Nyvaskede sokker']],
-  ];
-  const steiner = [...document.querySelectorAll('.scene button')];
-  const rolig = matchMedia('(prefers-reduced-motion: reduce)');
-  let runde = 0;
-  const hopp = el => {
-    if (rolig.matches) return;
-    el.querySelector('svg').animate([
-      { transform: 'none' },
-      { transform: 'translateY(-34px) rotate(-5deg)', offset: .4 },
-      { transform: 'scale(1.05,.93)', offset: .8 },
-      { transform: 'none' },
-    ], { duration: 520, easing: 'ease-out' });
+  // Toppen: du skrur på lampa, katten skrur den av.
+  // Med redusert bevegelse hopper alt rett til neste stilling, med samme timing.
+  const boks = $('boks');
+  const vent = ms => new Promise(r => setTimeout(r, ms));
+  const flytt = (id, transform, ms) => {
+    const el = $(id);
+    el.style.transition = `transform ${ms}ms ease-in-out`;
+    el.style.transform = transform;
+    return vent(ms);
   };
-  steiner.forEach((b, i) => b.onclick = () => {
-    hopp(b);
-    b.classList.add('glad');
-    b.querySelector('span').textContent = runder[runde][i][1];
-    const igjen = steiner.filter(x => !x.classList.contains('glad')).length;
-    $('hint').textContent = igjen ? `${igjen} ${igjen === 1 ? 'bekymring' : 'bekymringer'} igjen.` : 'Sånn. Da er vi i verden 2.0.';
-    $('igjen').hidden = igjen > 0;
-  });
-  $('igjen').onclick = () => {
-    runde = (runde + 1) % runder.length;
-    steiner.forEach((b, i) => { b.classList.remove('glad'); b.querySelector('span').textContent = runder[runde][i][0]; });
-    $('hint').textContent = 'Trykk på en bekymring.';
-    $('igjen').hidden = true;
-    steiner[0].focus({ preventScroll: true });
+  const lokk = (grader, ms) => flytt('lokk', `rotate(${-grader}deg)`, ms);
+  const pote = (grader, ms) => flytt('pote', `rotate(${grader}deg)`, ms);
+  const hode = (y, ms) => flytt('hode', `translateY(${y}px)`, ms);
+  const INNE = -30, KLAR = 108, SLAG = 146;
+  let du = 0, katten = 0, opptatt = false, tur = 0;
+  const lampe = pa => boks.setAttribute('aria-pressed', pa);
+  const stilling = tekst => { $('stilling').textContent = tekst || `Du ${du}, katten ${katten}`; };
+  const slaa = async ms => { await pote(SLAG, ms); lampe(false); katten++; stilling(); };
+  const inn = async ms => { await pote(INNE, ms); await lokk(0, ms / 2); };
+
+  const triks = [
+    async () => { await vent(500); await lokk(36, 350); await pote(KLAR, 500); await slaa(180); await vent(250); await inn(450); },
+    async () => { await vent(150); lokk(36, 120); await pote(KLAR, 180); await slaa(80); await vent(120); await inn(220); },
+    // Kikker først
+    async () => { await vent(500); lokk(60, 500); await hode(-24, 500); await vent(1100); await pote(KLAR, 350); await slaa(120); await vent(700); pote(INNE, 350); await hode(108, 400); await lokk(0, 200); },
+    // Lar deg tro at du vant
+    async () => { await vent(2600); lokk(36, 80); await pote(KLAR, 120); await slaa(70); await vent(150); await inn(250); },
+    // Blir liggende og passe på bryteren
+    async () => { await vent(250); await lokk(36, 200); await pote(KLAR, 300); await slaa(120); },
+    // Bryteren er sperret av poten
+    async () => { await vent(120); lampe(false); katten++; stilling(); await vent(500); lokk(60, 300); await hode(-24, 400); await vent(1200); pote(INNE, 350); await hode(108, 400); await lokk(0, 200); },
+    // Sovner med lyset på
+    async () => { await vent(500); lokk(60, 500); await hode(-24, 500); await vent(900); boks.classList.add('sover'); await hode(-14, 700); stilling('Den sovnet. Skru av, stille.'); },
+    // Vil plutselig ha lyset på
+    async () => { await vent(900); boks.classList.remove('sover'); await hode(-24, 200); await vent(700); await pote(SLAG, 350); await pote(KLAR - 20, 250); lampe(true); katten++; stilling(); await vent(1000); await pote(INNE, 350); await hode(108, 400); await lokk(0, 200); await vent(900); lampe(false); stilling(`Du ${du}, katten ${katten}. Katter, altså.`); },
+  ];
+  boks.onclick = async () => {
+    if (opptatt) return;
+    opptatt = true;
+    lampe(boks.getAttribute('aria-pressed') !== 'true');
+    du++;
+    stilling();
+    await triks[tur]();
+    tur = (tur + 1) % triks.length;
+    opptatt = false;
   };
 
   // Sumro: koble banklinja til bilaget
