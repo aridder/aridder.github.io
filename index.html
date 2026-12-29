@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="nb">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Asbjørn Riddervold</title>
+<meta name="description" content="Problemløser i Kantega og i hverdagen. Finner også løsninger på artige ting som ikke nødvendigvis er et problem.">
+<meta property="og:title" content="Asbjørn Riddervold">
+<meta property="og:description" content="Problemløser i Kantega og i hverdagen. Finner også løsninger på artige ting som ikke nødvendigvis er et problem.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23dc9a78' d='M5 28c-4 0-4-24 11-24s15 24 11 24z'/%3E%3Cg fill='none' stroke='%2335273d' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 15v1M20 15v1M12 21q4 4 8 0'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,300..500,100&family=Nunito:wght@400..700&display=swap">
+<style>
+:root{color-scheme:light dark;
+  --bg:light-dark(#f7eee9,#1e1821);--ink:light-dark(#35273d,#f6eaf1);--soft:light-dark(#66566b,#c3b2c5);
+  --ground:light-dark(#4a3550,#3a2a40);--card:light-dark(#fffaf6,#2b222f);--tint:light-dark(#f3e5de,#3b2f3f);--press:light-dark(#4a3550,#eadbe9);--press-on:light-dark(#fbf1ec,#302536);--mute:light-dark(#e6d0c6,#54434f);--clay:#c47258;--accent:light-dark(#8f4932,#f0b698);--on:#fbf1ec;--on-soft:#d9c6d6}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:32px}
+body{margin:0;color:var(--ink);background:var(--bg);font:400 17px/1.65 Nunito,ui-rounded,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;font-weight:420;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+a{color:inherit;text-underline-offset:.3em;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:6px;border-radius:12px}
+svg{display:block;width:100%;height:auto;overflow:visible}
+header>.inner,.scene,main>section,footer{padding-inline:max(6vw,20px)}
+.inner{max-width:1120px;margin-inline:auto}
+
+header{display:grid;grid-template-rows:1fr auto;min-height:min(100svh,800px)}
+header>.inner{width:100%;max-width:none;align-self:center;padding-block:clamp(48px,7vw,80px) 40px}
+header>.inner>div{max-width:1120px;margin-inline:auto}
+h1{font-size:clamp(42px,6vw,76px)}
+.lead{font-size:clamp(19px,1.8vw,22px);line-height:1.5;margin-top:20px;max-width:31em}
+.lead+.lead{margin-top:8px;color:var(--soft)}
+
+.scene{--floor:128px;color:var(--on);background:linear-gradient(to top,var(--ground) var(--floor),transparent 0)}
+.scene>div{max-width:1120px;margin-inline:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,4vw,64px)}
+.scene button{display:grid;grid-template-rows:auto 88px;padding:0;border:0;background:none;color:inherit;font:600 clamp(14px,1.5vw,18px)/1.25 Nunito,ui-rounded,system-ui,sans-serif;text-align:center;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.scene button span{align-self:center;text-wrap:balance}
+.scene button:focus-visible{outline:2px solid var(--on);outline-offset:4px;border-radius:14px}
+.scene svg{max-width:220px;margin-inline:auto;transition:transform .25s ease-out}
+.scene button:hover svg{transform:translateY(-4px)}
+.scene .kos,.scene .glad .stein{display:none}
+.scene .glad .kos{display:inline}
+.strek{fill:none;stroke:#35273d;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.hint{min-height:44px;margin-top:20px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-weight:600}
+.hint button{font:inherit;color:inherit;background:none;border:0;padding:0;min-height:44px;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.3em;cursor:pointer}
+
+section{padding-block:clamp(64px,9vw,120px)}
+.big{font:400 clamp(25px,3vw,36px)/1.32 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;letter-spacing:-.012em;max-width:25em}
+.big~p{font-size:19px;color:var(--soft);max-width:35em;margin-top:24px}
+.big~p+p{margin-top:12px}
+h2{font-size:clamp(32px,4vw,46px)}
+.work{padding-top:0}
+.list,.more{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px clamp(24px,4vw,48px);margin-top:36px}
+.more{grid-template-columns:repeat(3,minmax(0,1fr));margin-top:56px}
+article{display:grid;grid-template-rows:1fr auto}
+.name{display:flex;flex-wrap:wrap;align-items:baseline;gap:0 12px;padding:14px 4px 0;min-height:56px}
+h3{font-size:26px}.more h3{font-size:22px}
+.name span{color:var(--soft);font-size:16px}
+.name a{margin:-8px 0 -8px auto;padding-block:8px;font-size:16px;font-weight:600}
+.note{color:var(--soft);font-size:15px;margin-top:10px}
+
+.ui{background:var(--card);border-radius:22px;padding:24px;font-size:16px;line-height:1.35;box-shadow:0 1px 2px #35273d14,0 10px 26px #35273d12;display:flex;flex-direction:column;justify-content:center;gap:14px;min-height:292px}
+.more .ui{min-height:270px;padding:20px}
+.ui b{font-weight:700}.ui small{font-size:14px;color:var(--soft)}
+.ui .top{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.ui button{font:600 15px/1.2 inherit;font-family:inherit;color:var(--ink);background:var(--tint);border:0;border-radius:99px;min-height:44px;padding:0 16px;cursor:pointer}
+.ui button:hover{background:color-mix(in srgb,var(--tint) 86%,var(--ink))}
+.ui button[aria-pressed=true],.ui .main{background:var(--press);color:var(--press-on)}
+.ui .main:hover,.ui button[aria-pressed=true]:hover{background:color-mix(in srgb,var(--press) 88%,var(--clay))}
+.ui :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 14px;align-items:center;padding:9px 12px;border-radius:14px}
+.row small{display:block}
+.row .pill:first-child{width:14px;text-align:center}
+.row.on{background:var(--tint)}
+.pill{font-size:14px;font-weight:600;color:var(--accent);white-space:nowrap}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar{height:12px;border-radius:9px;background:var(--tint);overflow:hidden}
+.bar i{display:block;height:100%;border-radius:9px;background:var(--clay);transition:width .5s ease-out}
+.btns{display:flex;flex-wrap:wrap;gap:8px}
+input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--clay);cursor:pointer}
+input[type=search]{width:100%;height:46px;font:inherit;color:var(--ink);background:var(--tint);border:0;border-radius:14px;padding:0 14px}
+
+.ticket{display:grid;grid-template-columns:minmax(0,1fr) 116px;background:var(--ground);color:var(--on);border-radius:16px;position:relative}
+.ticket>div{padding:18px}
+.ticket small{color:var(--on-soft)}
+.ticket b{font:420 24px/1.15 Fraunces,Georgia,serif;font-variation-settings:"SOFT" 100;display:block;margin-bottom:6px}
+.ticket .qr{border-left:2px dashed #fbf1ec66;display:grid;place-items:center}
+.ticket .qr svg{width:76px}
+.step{display:flex;align-items:center;gap:12px}
+.step button{width:44px;padding:0;font-size:20px}
+.step span.num{min-width:5.6em;text-align:center;font-weight:600}
+[hidden]{display:none!important}
+.wave{display:flex;align-items:center;gap:2px;height:26px;width:62px}
+.wave i{flex:1;background:var(--clay);border-radius:2px}
+.hits{display:grid;gap:4px;align-content:start;min-height:158px}
+.hits .row{padding:6px 4px}
+
+.how{background:var(--ground);color:var(--on)}
+.how .inner{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:24px clamp(32px,8vw,110px)}
+.how p{font-size:19px;max-width:33em}
+.how p+p{margin-top:16px;color:var(--on-soft)}
+
+footer{padding-block:clamp(64px,8vw,110px)}
+dl{display:grid;grid-template-columns:repeat(3,minmax(0,auto));justify-content:space-between;gap:24px;margin:32px 0 0}
+dt{color:var(--soft)}
+dd{margin:0;font-size:19px;font-weight:600;overflow-wrap:anywhere}
+dd a{display:inline-block;padding-block:8px}
+
+@media(max-width:1000px){
+  .more{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .more article:last-child{grid-column:1/-1}
+  .ticket{grid-template-columns:minmax(0,1fr) 88px}.ticket>div{padding:16px 14px}.ticket b{font-size:20px}.ticket .qr svg{width:60px}
+}
+@media(max-width:760px){
+  header{min-height:min(100svh,680px)}
+  .scene{--floor:104px}
+  .list,.more,.how .inner,dl{grid-template-columns:minmax(0,1fr)}
+  dl{gap:14px}
+  .ui,.more .ui{min-height:0;padding:20px 16px}
+  .list,.more{gap:40px}
+  .more article:last-child{grid-column:auto}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="inner"><div>
+    <h1>Asbjørn Riddervold</h1>
+    <p class="lead">Problemløser i Kantega og i hverdagen.</p>
+    <p class="lead">Jeg prøver å løse problemer, men liker også å finne løsninger på artige ting som ikke nødvendigvis er et problem.</p>
+    <p class="hint"><span id="hint" aria-live="polite">Trykk på en bekymring.</span><button id="igjen" hidden>Finn på nye</button></p>
+  </div></div>
+  <div class="scene"><div>
+    <button type="button">
+      <svg viewBox="0 0 200 186" aria-hidden="true"><defs>
+          <linearGradient id="peach" x2=".7" y2="1"><stop stop-color="#f3c3a4"/><stop offset="1" stop-color="#dc9a78"/></linearGradient>
+          <linearGradient id="clay" x2=".7" y2="1"><stop stop-color="#cf8468"/><stop offset="1" stop-color="#ad614b"/></linearGradient>
+          <linearGradient id="rose" x2=".7" y2="1"><stop stop-color="#e8b3b3"/><stop offset="1" stop-color="#c98a90"/></linearGradient>
+          <linearGradient id="cream" x2=".7" y2="1"><stop stop-color="#fff8ef"/><stop offset="1" stop-color="#ecd5c1"/></linearGradient>
+        <linearGradient id="sten" x2=".7" y2="1"><stop stop-color="#b9a5b6"/><stop offset="1" stop-color="#8d7690"/></linearGradient></defs>
+        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
+        <g class="stein"><path transform="translate(100 179) scale(1 1) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
+        <g class="kos"><path d="M140 104h14c26 0 26 44 0 44h-14" fill="none" stroke="#dc9a78" stroke-width="13"/><path class="strek" style="stroke:#c9a9a0" d="M78 58c-9-10 9-16 0-28M112 58c-9-10 9-16 0-28"/><rect x="46" y="76" width="98" height="103" rx="20" fill="url(#peach)"/><ellipse cx="95" cy="82" rx="42" ry="10" fill="#7a4636"/><rect x="78" y="70" width="22" height="15" rx="6" fill="#fff8ef"/><path class="strek" d="M75 122v3M115 122v3M82 137q13 12 26 0"/></g>
+      </svg><span>Er ovnen av?</span></button>
+    <button type="button">
+      <svg viewBox="0 0 200 186" aria-hidden="true">
+        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
+        <g class="stein"><path transform="translate(100 179) scale(.84 1.22) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
+        <g class="kos"><path fill="url(#peach)" d="M44 179c-24 0-28-24-22-48 8-34 40-54 78-54s70 20 78 54c6 24 2 48-22 48z"/><path fill="none" stroke="#a65c42" stroke-width="8" stroke-linecap="round" d="M100 104c-8 2-10-8 0-10 16-2 24 14 8 22-24 10-52-2-46-20 8-18 58-18 78 2"/><g fill="#fff8ef"><circle cx="54" cy="118" r="4"/><circle cx="142" cy="122" r="4"/><circle cx="96" cy="85" r="4"/><circle cx="40" cy="148" r="4"/><circle cx="160" cy="150" r="4"/></g><path class="strek" d="M80 142v3M120 142v3M87 157q13 12 26 0"/></g>
+      </svg><span>Svarte jeg på mailen?</span></button>
+    <button type="button">
+      <svg viewBox="0 0 200 186" aria-hidden="true">
+        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
+        <g class="stein"><path transform="translate(100 179) scale(1.04 .82) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
+        <g class="kos"><path fill="none" stroke="#ad614b" stroke-width="15" stroke-linecap="round" d="M160 168c30-6 26-44 8-52"/><path fill="url(#clay)" d="M44 179c-16 0-18-20-14-40 6-26 34-36 72-36 44 0 68 22 68 54 0 16-6 22-18 22z"/><path fill="url(#clay)" d="M32 108L36 58l26 18h28l26-18 4 50c2 26-18 42-44 42s-46-16-44-42z"/><path class="strek" style="stroke-width:3" d="M34 116l-18-4M35 126l-18 3M118 116l18-4M117 126l18 3"/><path class="strek" d="M56 102v3M96 102v3M63 117q13 12 26 0"/></g>
+      </svg><span>Hva blir det til middag?</span></button>
+    <button type="button">
+      <svg viewBox="0 0 200 186" aria-hidden="true">
+        <ellipse cx="106" cy="178" rx="80" ry="7" fill="#241529" opacity=".5"/>
+        <g class="stein"><path transform="translate(100 179) scale(.9 1.06) translate(-100 -179)" fill="url(#sten)" d="M34 179c-18 0-22-24-15-50 9-36 41-58 82-58s71 23 80 58c7 26 3 50-15 50z"/><path class="strek" d="M64 116l18-7M136 116l-18-7M78 127v3M122 127v3M86 156q14-13 28 0"/></g>
+        <g class="kos"><path fill="url(#rose)" d="M58 44h62v66c0 10 6 15 16 19l26 10c20 8 18 40-6 40H86c-18 0-28-12-28-28z"/><path fill="#fff8ef" d="M54 34h70c5 0 7 3 7 7v14c0 4-2 7-7 7H54c-5 0-7-3-7-7V41c0-4 2-7 7-7z"/><path fill="#ad614b" d="M58 72h62v10H58z"/><path fill="#fff8ef" d="M150 134l12 5c20 8 18 40-6 40h-10c12-12 14-30 4-45z"/><path class="strek" d="M69 108v3M109 108v3M76 123q13 12 26 0"/></g>
+      </svg><span>Er det mandag alt?</span></button>
+  </div></div>
+</header>
+
+<main>
+  <section>
+    <div class="inner">
+      <p class="big">Jeg begynte på informatikk fordi jeg har en haug av ideer. Noen har jeg mer tro på enn andre, men alle kan kanskje være til nytte for noen, eller gjøre verden litt morsommere eller mer effektiv.</p>
+      <p>Til daglig koser jeg meg i Kantega, der jeg arbeider med ID studio og andre viktige ting.</p>
+      <p>Jeg ønsker meg en verden 2.0 der alle koser seg mer og bekymrer seg mindre.</p>
+    </div>
+  </section>
+
+  <section class="work">
+    <div class="inner">
+      <h2>Ting jeg lager</h2>
+      <p class="note">Små smakebiter, og flere av dem kan prøves. Navn og tall er oppdiktet.</p>
+      <div class="list">
+        <article id="p-medro">
+          <div class="ui">
+            <div class="top"><b>Tirsdag 12. mai</b><small>3 timer i dag</small></div>
+            <div>
+              <div class="row"><b class="num">09.00</b><div>Ada Berg<small>Konsultasjon</small></div><small>Ferdig</small></div>
+              <div class="row on"><b class="num">10.30</b><div>Jonas Eide<small>Videotime</small></div><span class="pill">Har bekreftet</span></div>
+              <div class="row"><b class="num">13.00</b><div>Mina Haug<small>Oppfølging</small></div><small>Venter svar</small></div>
+            </div>
+          </div>
+          <div class="name"><h3>Medro</h3><span>Journal for klinikker</span><a href="https://www.medro.no/">medro.no</a></div>
+        </article>
+        <article id="p-sumro">
+          <div class="ui">
+            <div class="top"><b>Bankavstemming</b><small>Mai</small></div>
+            <div>
+              <div class="row"><span class="pill">✓</span><div>Kontorleie<small>Bilag 41</small></div><span class="num">−8 500</span></div>
+              <div class="row"><span class="pill">✓</span><div>Faktura 107<small>Bilag 42</small></div><span class="num">24 000</span></div>
+              <div class="row on" id="bank"><span class="pill" id="bank-m">?</span><div>Strøm<small id="bank-b">Ligner på bilag 43</small></div><span class="num">−1 240</span></div>
+            </div>
+            <div class="top" style="align-items:center"><span>Avvik <b class="num" id="bank-a">1 240 kr</b></span><button class="main" id="bank-k">Koble</button></div>
+          </div>
+          <div class="name"><h3>Sumro</h3><span>Regnskap for små AS</span><a href="https://www.sumro.no">sumro.no</a></div>
+        </article>
+        <article id="p-kraft">
+          <div class="ui">
+            <b>Hva bygger du, energiminister?</b>
+            <div class="btns" id="kraft-v"><button aria-pressed="true" data-s="22" data-t="-9">Havvind</button><button aria-pressed="false" data-s="14" data-t="-17">Vind på land</button><button aria-pressed="false" data-s="9" data-t="7">Solceller</button></div>
+            <div><div class="top"><span>Strøm nok til alle</span><b class="num" id="kraft-s">74 %</b></div><div class="bar" style="margin-top:6px"><i id="kraft-sb" style="width:74%"></i></div></div>
+            <div><div class="top"><span>Velgernes tillit</span><b class="num" id="kraft-t">55 %</b></div><div class="bar" style="margin-top:6px"><i id="kraft-tb" style="width:55%"></i></div></div>
+          </div>
+          <div class="name"><h3>Kraft</h3><span>Spill om norsk energi</span><a href="https://grid.apps.abcdrime.no/">Spill</a></div>
+        </article>
+        <article id="p-sveiv">
+          <div class="ui">
+            <div class="ticket"><div><b>Sommerkonsert</b><small>Lørdag 12. juni kl. 18</small></div><div class="qr"><svg viewBox="0 0 9 9" role="img" aria-label="Billettkode, bare til pynt"><path fill="#fbf1ec" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM8 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1z"/></svg></div></div>
+            <div class="step"><button id="bil-m" aria-label="Færre billetter">−</button><span class="num" id="bil-n" aria-live="polite">2 billetter</span><button id="bil-p" aria-label="Flere billetter">+</button><b class="num" id="bil-k" style="margin-left:auto">500 kr</b></div>
+            <div><div class="bar"><i id="bil-b" style="width:71.7%"></i></div><small id="bil-s" style="display:block;margin-top:6px">86 av 120 plasser</small></div>
+          </div>
+          <div class="name"><h3>Sveiv</h3><span>Alt en forening trenger</span><a href="https://www.sveiv.no">sveiv.no</a></div>
+        </article>
+      </div>
+      <div class="more">
+        <article>
+          <div class="ui">
+            <div class="top"><b>Stua, 21°</b><small>Varmer når det er billig</small></div>
+            <svg viewBox="0 0 264 142" role="img" aria-label="Søyler for strømprisen gjennom døgnet. Varmen er på i de billigste timene, natt og ettermiddag."><rect x="2" y="78" width="17" height="42" rx="5" fill="var(--mute)"/><rect x="24" y="84" width="17" height="36" rx="5" fill="var(--clay)"/><rect x="46" y="87" width="17" height="33" rx="5" fill="var(--clay)"/><rect x="68" y="85" width="17" height="35" rx="5" fill="var(--clay)"/><rect x="90" y="62" width="17" height="58" rx="5" fill="var(--mute)"/><rect x="112" y="32" width="17" height="88" rx="5" fill="var(--mute)"/><rect x="134" y="24" width="17" height="96" rx="5" fill="var(--mute)"/><rect x="156" y="46" width="17" height="74" rx="5" fill="var(--mute)"/><rect x="178" y="60" width="17" height="60" rx="5" fill="var(--clay)"/><rect x="200" y="65" width="17" height="55" rx="5" fill="var(--clay)"/><rect x="222" y="50" width="17" height="70" rx="5" fill="var(--mute)"/><rect x="244" y="28" width="17" height="92" rx="5" fill="var(--mute)"/><g fill="var(--soft)" font-size="13" font-family="Nunito,sans-serif"><text x="2" y="139">00</text><text x="90" y="139">08</text><text x="178" y="139">16</text></g></svg>
+            <small><i style="display:inline-block;width:11px;height:11px;border-radius:4px;background:var(--clay)"></i> Varmen på &nbsp; Høyde: strømpris</small>
+          </div>
+          <div class="name"><h3>Heat Planner</h3><a href="https://github.com/aridder/ha-heat-planner">GitHub</a></div>
+        </article>
+        <article>
+          <div class="ui">
+            <div class="top"><b id="land-t">I dag</b><small id="land-n">Daler og fjorder</small></div>
+            <svg viewBox="0 0 264 120" role="img" aria-label="Snitt gjennom landskapet" style="border-radius:14px;overflow:hidden;background:var(--tint)"><path id="land-i" fill="#fff" opacity="0"/><path id="land-b" fill="#dca083"/><path id="land-f" fill="var(--clay)"/><path id="land-d" fill="#6b4a70"/></svg>
+            <input type="range" id="land-r" min="0" max="3" step="1" value="3" aria-label="Reis i tid">
+          </div>
+          <div class="name"><h3>Slik ble landet formet</h3><a href="https://www.landskapshistorie.no/">Se den</a></div>
+        </article>
+        <article>
+          <div class="ui">
+            <input type="search" id="rec-q" value="bass" aria-label="Søk i gamle lyder" autocomplete="off">
+            <div class="hits" id="rec-h"><div class="row"><span class="wave" aria-hidden="true"><i style="height:69%"></i><i style="height:73%"></i><i style="height:25%"></i><i style="height:53%"></i><i style="height:85%"></i><i style="height:82%"></i><i style="height:71%"></i><i style="height:58%"></i><i style="height:81%"></i><i style="height:65%"></i><i style="height:94%"></i><i style="height:47%"></i><i style="height:84%"></i><i style="height:37%"></i></span><div>Varm bass<small>Sommernatt.flp</small></div></div><div class="row"><span class="wave" aria-hidden="true"><i style="height:37%"></i><i style="height:92%"></i><i style="height:28%"></i><i style="height:52%"></i><i style="height:35%"></i><i style="height:83%"></i><i style="height:77%"></i><i style="height:80%"></i><i style="height:68%"></i><i style="height:46%"></i><i style="height:32%"></i><i style="height:82%"></i><i style="height:23%"></i><i style="height:69%"></i></span><div>Bass med klang<small>Demo 14.flp</small></div></div><div class="row"><span class="wave" aria-hidden="true"><i style="height:27%"></i><i style="height:31%"></i><i style="height:30%"></i><i style="height:66%"></i><i style="height:41%"></i><i style="height:59%"></i><i style="height:52%"></i><i style="height:97%"></i><i style="height:47%"></i><i style="height:97%"></i><i style="height:24%"></i><i style="height:94%"></i><i style="height:40%"></i><i style="height:75%"></i></span><div>Dyp subbass<small>Kjeller.flp</small></div></div><div class="row" hidden><span class="wave" aria-hidden="true"><i style="height:50%"></i><i style="height:95%"></i><i style="height:89%"></i><i style="height:36%"></i><i style="height:67%"></i><i style="height:97%"></i><i style="height:80%"></i><i style="height:100%"></i><i style="height:94%"></i><i style="height:28%"></i><i style="height:97%"></i><i style="height:21%"></i><i style="height:80%"></i><i style="height:53%"></i></span><div>Myke akkorder<small>Sommernatt.flp</small></div></div><div class="row" hidden><span class="wave" aria-hidden="true"><i style="height:50%"></i><i style="height:58%"></i><i style="height:33%"></i><i style="height:70%"></i><i style="height:81%"></i><i style="height:39%"></i><i style="height:31%"></i><i style="height:28%"></i><i style="height:22%"></i><i style="height:71%"></i><i style="height:90%"></i><i style="height:57%"></i><i style="height:27%"></i><i style="height:48%"></i></span><div>Støvete trommer<small>Demo 9.flp</small></div></div><small id="rec-0" hidden>Ingen treff. Prøv «trommer».</small></div>
+          </div>
+          <div class="name"><h3>Recall</h3><a href="https://github.com/aridder/recall-releases/releases/latest">Last ned</a></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="how">
+    <div class="inner">
+      <h2>Slik lager jeg det</h2>
+      <div>
+        <p>Jeg lager alle tingene mine med et ganske komplekst oppsett av AI-agenter. De planlegger, bygger, tester og ser over hverandres arbeid, og faste sperrer stopper det som ikke holder mål.</p>
+        <p>Det gjør det enkelt å utforske nye ideer trygt. Jeg kan prøve noe, se om det er liv laga, og legge det bort igjen uten at noe annet går i stykker. De viktige avgjørelsene tar jeg selv.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="kontakt">
+  <div class="inner">
+    <h2>Nå meg</h2>
+    <dl>
+      <div><dt>E-post</dt><dd><a href="mailto:aridder@protonmail.com">aridder@protonmail.com</a></dd></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/aridder">github.com/aridder</a></dd></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ariddervold">linkedin.com/in/ariddervold</a></dd></div>
+    </dl>
+  </div>
+</footer>
+<script>
+{
+  const $ = id => document.getElementById(id);
+
+  // Toppen: bekymringer blir til kos
+  const runder = [
+    [['Er ovnen av?', 'Kakao'], ['Svarte jeg på mailen?', 'Kanelbolle'], ['Hva blir det til middag?', 'Katt på fanget'], ['Er det mandag alt?', 'Ullsokker']],
+    [['Hvor la jeg nøklene?', 'Mer kakao'], ['Burde jeg løpt en tur?', 'Bolle nummer to'], ['Hva betydde den «ok»-en?', 'Katten sover'], ['Skulle jeg hatt paraply?', 'Tørre sokker']],
+    [['Er passet gått ut?', 'Kakao med krem'], ['Hva het han igjen?', 'Bolle til deling'], ['Lagret jeg dokumentet?', 'Katten maler'], ['Hva er det som lukter?', 'Nyvaskede sokker']],
+  ];
+  const steiner = [...document.querySelectorAll('.scene button')];
+  const rolig = matchMedia('(prefers-reduced-motion: reduce)');
+  let runde = 0;
+  const hopp = el => {
+    if (rolig.matches) return;
+    el.querySelector('svg').animate([
+      { transform: 'none' },
+      { transform: 'translateY(-34px) rotate(-5deg)', offset: .4 },
+      { transform: 'scale(1.05,.93)', offset: .8 },
+      { transform: 'none' },
+    ], { duration: 520, easing: 'ease-out' });
+  };
+  steiner.forEach((b, i) => b.onclick = () => {
+    hopp(b);
+    b.classList.add('glad');
+    b.querySelector('span').textContent = runder[runde][i][1];
+    const igjen = steiner.filter(x => !x.classList.contains('glad')).length;
+    $('hint').textContent = igjen ? `${igjen} ${igjen === 1 ? 'bekymring' : 'bekymringer'} igjen.` : 'Sånn. Da er vi i verden 2.0.';
+    $('igjen').hidden = igjen > 0;
+  });
+  $('igjen').onclick = () => {
+    runde = (runde + 1) % runder.length;
+    steiner.forEach((b, i) => { b.classList.remove('glad'); b.querySelector('span').textContent = runder[runde][i][0]; });
+    $('hint').textContent = 'Trykk på en bekymring.';
+    $('igjen').hidden = true;
+    steiner[0].focus({ preventScroll: true });
+  };
+
+  // Sumro: koble banklinja til bilaget
+  let koblet = false;
+  $('bank-k').onclick = () => {
+    koblet = !koblet;
+    $('bank').classList.toggle('on', !koblet);
+    $('bank-m').textContent = koblet ? '✓' : '?';
+    $('bank-b').textContent = koblet ? 'Bilag 43' : 'Ligner på bilag 43';
+    $('bank-a').textContent = koblet ? '0 kr' : '1 240 kr';
+    $('bank-k').textContent = koblet ? 'Angre' : 'Koble';
+  };
+
+  // Kraft: valgene flytter strøm og tillit
+  $('kraft-v').onclick = e => {
+    const knapp = e.target.closest('button');
+    if (!knapp) return;
+    knapp.setAttribute('aria-pressed', knapp.getAttribute('aria-pressed') !== 'true');
+    let strom = 52, tillit = 64;
+    for (const b of $('kraft-v').querySelectorAll('[aria-pressed=true]')) { strom += +b.dataset.s; tillit += +b.dataset.t; }
+    for (const [id, v] of [['kraft-s', strom], ['kraft-t', tillit]]) { $(id).textContent = v + ' %'; $(id + 'b').style.width = v + '%'; }
+  };
+
+  // Sveiv: antall billetter
+  let antall = 2;
+  const billetter = d => {
+    antall = Math.min(8, Math.max(1, antall + d));
+    $('bil-n').textContent = antall + (antall === 1 ? ' billett' : ' billetter');
+    $('bil-k').textContent = (antall * 250).toLocaleString('nb-NO') + ' kr';
+    $('bil-s').textContent = 84 + antall + ' av 120 plasser';
+    $('bil-b').style.width = (84 + antall) / 1.2 + '%';
+  };
+  $('bil-m').onclick = () => billetter(-1);
+  $('bil-p').onclick = () => billetter(1);
+
+  // Slik ble landet formet: fire tidspunkter, samme antall punkter
+  const tider = [
+    ['1,1 milliarder år siden', 'En fjellkjede reiser seg', [78, 50, 30, 14, 26, 12, 34, 56, 80]],
+    ['420 millioner år siden', 'Den kaledonske fjellkjeden', [40, 16, 28, 10, 22, 38, 56, 70, 82]],
+    ['20 000 år siden', 'Isen graver', [54, 48, 60, 88, 62, 50, 70, 80, 90]],
+    ['I dag', 'Daler og fjorder', [52, 44, 58, 104, 62, 46, 74, 66, 92]],
+  ];
+  const flate = (h, ned, demp) => {
+    const p = h.map((y, i) => [i * 33, Math.min(120, ned + y * demp)]);
+    let d = `M0 ${p[0][1]}`;
+    for (let i = 1; i < p.length; i++) { const m = (p[i - 1][0] + p[i][0]) / 2; d += `C${m} ${p[i - 1][1]} ${m} ${p[i][1]} ${p[i][0]} ${p[i][1]}`; }
+    return d + 'V120H0Z';
+  };
+  const land = () => {
+    const i = +$('land-r').value, [tid, navn, h] = tider[i];
+    $('land-t').textContent = tid;
+    $('land-n').textContent = navn;
+    $('land-r').setAttribute('aria-valuetext', `${tid}: ${navn}`);
+    $('land-b').setAttribute('d', flate(h, 0, 1));
+    $('land-f').setAttribute('d', flate(h, 34, .75));
+    $('land-d').setAttribute('d', flate(h, 70, .5));
+    $('land-i').setAttribute('d', 'M0 26C80 14 180 14 264 34V120H0Z');
+    $('land-i').setAttribute('opacity', i === 2 ? 1 : 0);
+  };
+  $('land-r').oninput = land;
+  land();
+
+  // Recall: søk
+  $('rec-q').oninput = () => {
+    const q = $('rec-q').value.trim().toLowerCase();
+    let treff = 0;
+    for (const r of $('rec-h').querySelectorAll('.row')) { r.hidden = treff === 3 || !r.textContent.toLowerCase().includes(q); if (!r.hidden) treff++; }
+    $('rec-0').hidden = treff > 0;
+  };
+}
+</script>
+</body>
+</html>
