@@ -61,3 +61,5 @@ Frisbeen i åpningen er deretter gitt skrå vinkel, en synlig støpt kant, lys p
 ## Personlig bilde
 
 Bildet ved «Litt om meg» er hentet fra iCloud-albumet brukeren delte. Brukerens foto er beholdt uten beskjæring eller generative endringer. To eksisterende JPEG-størrelser fra albumet brukes med srcset, faste dimensjoner og lazy loading. Filene lagres i assets, slik at nettsiden ikke avhenger av den tidsbegrensede albumlenken.
+
+Etter tilbakemelding er bildet flyttet fra «Litt om meg» til kontaktdelen. Det vises mindre (180 px på desktop og 160 px på mobil), med hele motivet bevart. Om-seksjonen har igjen den opprinnelige tekstbredden.
