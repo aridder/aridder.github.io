@@ -49,3 +49,9 @@ ID Studio-demoen viser bevismal, tilbud, mottak i en illustrert lommebok, foresp
 Prosjekttekstene forklarer problemene Asbjørn ønsker å bidra til å løse. Kraft viser kvalitative avveininger om produksjon, natur og nett sammen med det forenklede talleksemplet.
 
 Frisbeen følger alltid brukerens scrolling. Ingen av/på-knapp. Trær ligger i mellomrommene ved seksjonsgrensene. Ved kurven på hull 11 viser scorekortet par 3, 2 kast og birdie −1. Publikum løfter armene og gjør tre korte hopp; hoppene slås av ved redusert bevegelse.
+
+## Kortere og mer personlig
+
+Kortet ned prosjekttekstene og ID Studio-introduksjonen. «Bak prosjektene» sier nå eksplisitt at Asbjørn lager ting for å lære, bruker KI underveis og vil lage gode, trygge tjenester som løser problemer. Dette beskriver en ambisjon, ikke en påstand om dokumentert sikkerhet i alle prosjektene.
+
+Åpningsillustrasjonen beholder frisbeen og høydekurvene, men fjerner mållinjer, snitt, tekniske merkelapper og teksten rundt skiven. En liten skog erstatter snittet. Banen har nå 21 trær, et svakt spor etter disken og en kort bevegelse i trekronene ved passering. Redusert bevegelse slår av de ekstra effektene; frisbeen følger fortsatt scrollen.

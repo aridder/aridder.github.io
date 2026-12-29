@@ -15,7 +15,7 @@ const assert=require('node:assert/strict');
   // The disc follows scrolling without controls; reduced motion suppresses cheering animation.
   await page.emulateMedia({reducedMotion:'reduce'});await page.reload();assert.equal(await page.locator('#kast-valg').count(),0);assert.notEqual(await page.locator('#skive').evaluate(e=>getComputedStyle(e).display),'none');
   await page.evaluate(()=>scrollTo(0,(document.documentElement.scrollHeight-innerHeight)*.5));await page.waitForTimeout(100);const disc=await page.locator('#skive').boundingBox();assert.ok(disc.y>=0&&disc.y<900);
-  await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await page.waitForTimeout(100);assert.equal(await page.locator('.friend').first().evaluate(e=>getComputedStyle(e).animationName),'none');assert.match(await page.locator('#birdie').innerText(),/11/);assert.doesNotMatch(await page.locator('#birdie').innerText(),/Den satt/);assert.equal(await page.locator('.course-tree').count(),9);
+  await page.evaluate(()=>scrollTo(0,document.documentElement.scrollHeight));await page.waitForTimeout(100);assert.equal(await page.locator('.friend').first().evaluate(e=>getComputedStyle(e).animationName),'none');assert.match(await page.locator('#birdie').innerText(),/11/);assert.doesNotMatch(await page.locator('#birdie').innerText(),/Den satt/);assert.equal(await page.locator('.course-tree').count(),21);
   assert.doesNotMatch(await page.locator('.om').innerText(),/Jeg liker frisbee/);console.log(width,'visible disc, trees, hole 11, cheering and reduced motion passed');
  }
  assert.deepEqual(errors,[]);await browser.close();
