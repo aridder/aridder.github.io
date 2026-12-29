@@ -4,15 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Asbjørn Riddervold</title>
-<meta name="description" content="Asbjørn Riddervold. Jobber i Kantega med ID studio og lager egne prosjekter på fritida.">
+<meta name="description" content="Asbjørn Riddervold. Jobber i Kantega med ID Studio og lager egne prosjekter på fritida.">
 <meta property="og:title" content="Asbjørn Riddervold">
-<meta property="og:description" content="Asbjørn Riddervold. Jobber i Kantega med ID studio og lager egne prosjekter på fritida.">
+<meta property="og:description" content="Asbjørn Riddervold. Jobber i Kantega med ID Studio og lager egne prosjekter på fritida.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#0d355c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230d355c'/%3E%3Ccircle cx='16' cy='16' r='10' fill='%23ffd23f'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%230d355c'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400..700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Schibsted+Grotesk:wght@400..700&family=Baloo+2:wght@600&family=Rubik:wght@400;600&family=Inter:wght@400;600&family=Cormorant+Garamond:wght@500&family=Hanken+Grotesk:wght@400;600&display=swap">
 <style>
 :root{color-scheme:dark;--bg:#0d355c;--dyp:#082a4b;--ink:#f2f6f1;--soft:#b3cbdd;--line:#f2f6f159;--sol:#ffd23f}
 *{box-sizing:border-box;min-width:0}
@@ -140,8 +140,11 @@ dd a{display:inline-block;padding-block:6px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="demos.css">
+<script src="demos.js" defer></script>
 </head>
 <body>
+<a class="skip-link" href="#prosjekter">Hopp til prosjektene</a>
 <svg id="bane" aria-hidden="true"><path id="bane-alt" stroke="#f2f6f159" stroke-width="1.6" stroke-dasharray="1 8"/><path id="bane-flydd" stroke="#ffd23f" stroke-width="2"/><g id="skive" hidden><circle r="10" fill="#ffd23f"/><circle r="6.5" fill="none" stroke="#0d355c" stroke-width="1"/></g></svg>
 
 <header>
@@ -149,7 +152,7 @@ dd a{display:inline-block;padding-block:6px}
     <div>
       <h1>Asbjørn Riddervold</h1>
       <p class="lead">Jeg liker å finne ut av ting. Og å lage noe av det.</p>
-      <p class="sub">Til daglig jobber jeg i <a href="https://www.kantega.no/">Kantega</a> med ID studio.</p>
+      <p class="sub">Til daglig jobber jeg i <a href="https://www.kantega.no/">Kantega</a> med <a href="https://studio.kantega.id/">ID Studio</a>.</p>
     </div>
     <figure class="tegning">
       <svg viewBox="0 0 560 480" role="img" aria-label="Arbeidstegning av en gul kasteskive, sett ovenfra og i snitt, 21,1 cm bred. Bak ligger et kart med høydekurver. På skiven står det Asbjørn Riddervold, nysgjerrig, lager ting.">
@@ -186,94 +189,48 @@ dd a{display:inline-block;padding-block:6px}
     <div class="inner">
       <h2>Litt om meg</h2>
       <ol class="merk">
-        <li><h3>På jobb</h3><p>Jeg jobber i <a href="https://www.kantega.no/">Kantega</a>, blant annet med ID studio. Prosjektene lenger ned på siden er mine egne.</p></li>
+        <li><h3>På jobb</h3><p>I <a href="https://www.kantega.no/">Kantega</a> jobber jeg blant annet med <a href="https://studio.kantega.id/">ID Studio</a>, en plattform for å lage, utstede og verifisere digitale bevis. Prosjektene under er mine egne.</p></li>
         <li><h3>Utenom</h3><p>Jeg liker frisbee, natur og å forstå mer av samfunnet rundt meg. Det dukker gjerne opp en idé til noe jeg har lyst til å lage også.</p></li>
       </ol>
     </div>
   </section>
 
-  <section class="lager">
+  <section class="lager" id="prosjekter">
     <div class="inner">
       <h2>Ting jeg lager</h2>
       <p class="stor">Noen ideer blir til prosjekter. Her er noen av mine.</p>
-      <p class="note">Prøv demoene her, eller gå videre til prosjektene. Demoene bruker fiktive data.</p>
-      <div class="kraft" id="p-kraft">
-        <div class="ui">
-            <b>Hva bygger du, energiminister?</b>
-            <div class="btns" id="kraft-v"><button aria-pressed="true" data-s="22" data-t="-9">Havvind</button><button aria-pressed="false" data-s="14" data-t="-17">Vind på land</button><button aria-pressed="false" data-s="9" data-t="7">Solceller</button></div>
-            <div><div class="top"><span>Strøm nok til alle</span><b class="num" id="kraft-s">74 %</b></div><div class="bar" style="margin-top:6px"><i id="kraft-sb" style="width:74%"></i></div></div>
-            <div><div class="top"><span>Velgernes tillit</span><b class="num" id="kraft-t">55 %</b></div><div class="bar" style="margin-top:6px"><i id="kraft-tb" style="width:55%"></i></div></div>
-          </div>
-        <div>
-          <h3>Kraft</h3>
-          <p>Et spill der du er Norges energiminister.</p>
-          <p>Hvor skal strømmen komme fra, og hva skal vi prioritere? I Kraft kan du prøve ulike valg og se hva de fører til.</p>
-          <p>Jeg vil gjøre energispørsmål lettere å forstå og utforske.</p>
-          <a href="https://grid.apps.abcdrime.no/">Spill Kraft</a>
-        </div>
-      </div>
-      <div class="rutenett">
-        <article id="p-sumro">
-          <div class="ui">
-            <div class="top"><b>Bankavstemming</b><small>Mai</small></div>
-            <div>
-              <div class="row"><span class="pill">✓</span><div>Kontorleie<small>Bilag 41</small></div><span class="num">−8 500</span></div>
-              <div class="row"><span class="pill">✓</span><div>Faktura 107<small>Bilag 42</small></div><span class="num">24 000</span></div>
-              <div class="row on" id="bank"><span class="pill" id="bank-m">?</span><div>Strøm<small id="bank-b">Ligner på bilag 43</small></div><span class="num">−1 240</span></div>
-            </div>
-            <div class="top" style="align-items:center"><span>Avvik <b class="num" id="bank-a">1 240 kr</b></span><button class="main" id="bank-k">Koble</button></div>
-          </div>
-          <div class="name"><h3>Sumro</h3><a href="https://www.sumro.no">sumro.no</a></div>
-          <p class="hva">Regnskap for små AS, med åpen regnskapskode.</p>
-        </article>
-        <article id="p-medro">
-          <div class="ui">
-            <div class="top"><b>Tirsdag 12. mai</b><small>3 timer i dag</small></div>
-            <div>
-              <div class="row"><b class="num">09.00</b><div>Ada Berg<small>Konsultasjon</small></div><small>Ferdig</small></div>
-              <div class="row on"><b class="num">10.30</b><div>Jonas Eide<small>Videotime</small></div><span class="pill">Har bekreftet</span></div>
-              <div class="row"><b class="num">13.00</b><div>Mina Haug<small>Oppfølging</small></div><small>Venter svar</small></div>
-            </div>
-          </div>
-          <div class="name"><h3>Medro</h3><a href="https://www.medro.no/">medro.no</a></div>
-          <p class="hva">Et journalsystem for klinikker.</p>
-        </article>
-        <article id="p-sveiv">
-          <div class="ui">
-            <div class="ticket"><div><b>Sommerkonsert</b><small>Lørdag 12. juni kl. 18</small></div><div class="qr"><svg viewBox="0 0 9 9" role="img" aria-label="Billettkode, bare til pynt"><path fill="#fbf1ec" d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM7 0h1v1h-1zM8 0h1v1h-1zM0 1h1v1h-1zM2 1h1v1h-1zM3 1h1v1h-1zM4 1h1v1h-1zM5 1h1v1h-1zM6 1h1v1h-1zM8 1h1v1h-1zM0 2h1v1h-1zM1 2h1v1h-1zM2 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM5 3h1v1h-1zM1 4h1v1h-1zM2 4h1v1h-1zM7 4h1v1h-1zM2 5h1v1h-1zM3 5h1v1h-1zM4 5h1v1h-1zM8 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM8 6h1v1h-1zM0 7h1v1h-1zM2 7h1v1h-1zM4 7h1v1h-1zM5 7h1v1h-1zM6 7h1v1h-1zM8 7h1v1h-1zM0 8h1v1h-1zM1 8h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1z"/></svg></div></div>
-            <div class="step"><button id="bil-m" aria-label="Færre billetter">−</button><span class="num" id="bil-n" aria-live="polite">2 billetter</span><button id="bil-p" aria-label="Flere billetter">+</button><b class="num" id="bil-k" style="margin-left:auto">500 kr</b></div>
-            <div><div class="bar"><i id="bil-b" style="width:71.7%"></i></div><small id="bil-s" style="display:block;margin-top:6px">86 av 120 plasser</small></div>
-          </div>
-          <div class="name"><h3>Sveiv</h3><a href="https://www.sveiv.no">sveiv.no</a></div>
-          <p class="hva">Billetter, frivillige og nyhetsbrev for foreninger.</p>
-        </article>
-        <article>
-          <div class="ui">
-            <div class="top"><b>Stua, 21°</b><small>Varmer når det er billig</small></div>
-            <svg viewBox="0 0 264 142" role="img" aria-label="Søyler for strømprisen gjennom døgnet. Varmen er på i de billigste timene, natt og ettermiddag."><rect x="2" y="78" width="17" height="42" rx="5" fill="var(--mute)"/><rect x="24" y="84" width="17" height="36" rx="5" fill="var(--clay)"/><rect x="46" y="87" width="17" height="33" rx="5" fill="var(--clay)"/><rect x="68" y="85" width="17" height="35" rx="5" fill="var(--clay)"/><rect x="90" y="62" width="17" height="58" rx="5" fill="var(--mute)"/><rect x="112" y="32" width="17" height="88" rx="5" fill="var(--mute)"/><rect x="134" y="24" width="17" height="96" rx="5" fill="var(--mute)"/><rect x="156" y="46" width="17" height="74" rx="5" fill="var(--mute)"/><rect x="178" y="60" width="17" height="60" rx="5" fill="var(--clay)"/><rect x="200" y="65" width="17" height="55" rx="5" fill="var(--clay)"/><rect x="222" y="50" width="17" height="70" rx="5" fill="var(--mute)"/><rect x="244" y="28" width="17" height="92" rx="5" fill="var(--mute)"/><g fill="var(--soft)" font-size="13" font-family="Nunito,sans-serif"><text x="2" y="139">00</text><text x="90" y="139">08</text><text x="178" y="139">16</text></g></svg>
-            <small><i style="display:inline-block;width:11px;height:11px;border-radius:4px;background:var(--clay)"></i> Varmen på &nbsp; Høyde: strømpris</small>
-          </div>
-          <div class="name"><h3>Heat Planner</h3><a href="https://github.com/aridder/ha-heat-planner">GitHub</a></div>
-          <p class="hva">Planlegger varmen etter komfort, strømpris og nettleie.</p>
-        </article>
-        <article>
-          <div class="ui">
-            <div class="top"><b id="land-t">I dag</b><small id="land-n">Daler og fjorder</small></div>
-            <svg viewBox="0 0 264 120" role="img" aria-label="Snitt gjennom landskapet" style="border-radius:14px;overflow:hidden;background:var(--tint)"><path id="land-i" fill="#fff" opacity="0"/><path id="land-b" fill="#a9c9e2"/><path id="land-f" fill="var(--clay)"/><path id="land-d" fill="#0d355c"/></svg>
-            <input type="range" id="land-r" min="0" max="3" step="1" value="3" aria-label="Reis i tid">
-          </div>
-          <div class="name"><h3>Slik ble landet formet</h3><a href="https://www.landskapshistorie.no/">Se den</a></div>
-          <p class="hva">Norges landskap gjennom en milliard år.</p>
-        </article>
-        <article>
-          <div class="ui">
-            <input type="search" id="rec-q" value="bass" aria-label="Søk i gamle lyder" autocomplete="off">
-            <div class="hits" id="rec-h"><div class="row"><span class="wave" aria-hidden="true"><i style="height:69%"></i><i style="height:73%"></i><i style="height:25%"></i><i style="height:53%"></i><i style="height:85%"></i><i style="height:82%"></i><i style="height:71%"></i><i style="height:58%"></i><i style="height:81%"></i><i style="height:65%"></i><i style="height:94%"></i><i style="height:47%"></i><i style="height:84%"></i><i style="height:37%"></i></span><div>Varm bass<small>Sommernatt.flp</small></div></div><div class="row"><span class="wave" aria-hidden="true"><i style="height:37%"></i><i style="height:92%"></i><i style="height:28%"></i><i style="height:52%"></i><i style="height:35%"></i><i style="height:83%"></i><i style="height:77%"></i><i style="height:80%"></i><i style="height:68%"></i><i style="height:46%"></i><i style="height:32%"></i><i style="height:82%"></i><i style="height:23%"></i><i style="height:69%"></i></span><div>Bass med klang<small>Demo 14.flp</small></div></div><div class="row"><span class="wave" aria-hidden="true"><i style="height:27%"></i><i style="height:31%"></i><i style="height:30%"></i><i style="height:66%"></i><i style="height:41%"></i><i style="height:59%"></i><i style="height:52%"></i><i style="height:97%"></i><i style="height:47%"></i><i style="height:97%"></i><i style="height:24%"></i><i style="height:94%"></i><i style="height:40%"></i><i style="height:75%"></i></span><div>Dyp subbass<small>Kjeller.flp</small></div></div><div class="row" hidden><span class="wave" aria-hidden="true"><i style="height:50%"></i><i style="height:95%"></i><i style="height:89%"></i><i style="height:36%"></i><i style="height:67%"></i><i style="height:97%"></i><i style="height:80%"></i><i style="height:100%"></i><i style="height:94%"></i><i style="height:28%"></i><i style="height:97%"></i><i style="height:21%"></i><i style="height:80%"></i><i style="height:53%"></i></span><div>Myke akkorder<small>Sommernatt.flp</small></div></div><div class="row" hidden><span class="wave" aria-hidden="true"><i style="height:50%"></i><i style="height:58%"></i><i style="height:33%"></i><i style="height:70%"></i><i style="height:81%"></i><i style="height:39%"></i><i style="height:31%"></i><i style="height:28%"></i><i style="height:22%"></i><i style="height:71%"></i><i style="height:90%"></i><i style="height:57%"></i><i style="height:27%"></i><i style="height:48%"></i></span><div>Støvete trommer<small>Demo 9.flp</small></div></div><small id="rec-0" hidden>Ingen treff. Prøv «trommer».</small></div>
-          </div>
-          <div class="name"><h3>Recall</h3><a href="https://github.com/aridder/recall-releases/releases/latest">Last ned</a></div>
-          <p class="hva">Søk i lydene fra gamle musikkprosjekter.</p>
-        </article>
-      </div>
+      <p class="note">Små, forenklede demoer med eksempeldata. Prøv her, eller åpne selve prosjektet.</p>
+<div class="kraft" id="p-kraft"><div class="demo kraft-demo" role="group" aria-label="Kraft, interaktiv demo">
+<div class="demo-top"><b>KRAFT</b><span>Forenklet demo</span></div>
+<div class="power-scene"><svg viewBox="0 0 400 130" aria-hidden="true"><path fill="#153b46" d="M0 45L60 20 110 70 150 45 210 90 265 30 320 55 400 10V130H0Z"/><path fill="#215462" d="M0 85L80 65 150 105 240 75 310 110 400 60V130H0Z"/><path d="M55 105L175 60 285 100 350 50" fill="none" stroke="#72e3c3" stroke-dasharray="4 5"/><g fill="#ffd599"><circle cx="55" cy="105" r="5"/><circle cx="175" cy="60" r="5"/><circle cx="285" cy="100" r="5"/><circle cx="350" cy="50" r="5"/></g></svg><span>Et kraftsystem. Flere hensyn.</span></div>
+<p class="demo-hint">Slå tiltak av og på. Klarer du å dekke behovet gjennom døgnet?</p>
+<div class="demo-tabs" aria-label="Tiltak i Kraft"><button data-power="wind" aria-pressed="true">Havvind</button><button data-power="solar" aria-pressed="false">Solkraft</button><button data-power="save" aria-pressed="false">Spar energi</button></div>
+<div class="power-balance"><div class="balance-legend"><span><i></i> Produksjon</span><span><i></i> Behov</span></div><div class="balance-chart" id="power-chart" role="img" aria-label="Produksjon og behov i et oppdiktet eksempeldøgn"></div><p id="power-balance" role="status"></p></div><div class="power-result" aria-live="polite"><strong id="power-title">Mer kraft når det blåser</strong><p id="power-copy">Vindkraft til havs trenger både nett og fleksibilitet når vinden varierer.</p><div class="power-tags" id="power-tags"><span>Produksjon</span><span>Nett</span><span>Vær</span></div></div>
+<small class="demo-foot">Oppdiktet eksempeldøgn. Spillets kraftmodell er mer omfattende.</small>
+</div><div><h3>Kraft</h3><p>Et spill der du er Norges energiminister.</p><p>Hvor skal strømmen komme fra, og hva skal vi prioritere? I Kraft kan du prøve ulike valg og se hva de fører til.</p><p>Jeg vil gjøre energispørsmål lettere å forstå og utforske.</p><a href="https://grid.apps.abcdrime.no/">Spill Kraft</a></div></div><div class="rutenett"><article id="sumro-demo"><div class="demo sumro-demo" role="group" aria-label="Sumro, interaktiv demo"><div class="demo-top"><b>Sumro</b><span>Demo</span></div><p class="demo-hint">Koble en banktransaksjon til riktig bilag.</p>
+<div class="account-heading"><span>Bankavstemming</span><span>Mai</span></div>
+<div class="ledger-row"><div><b>Kontorleie</b><small>Bilag 41 · Avstemt</small></div><span>−8 500</span></div>
+<div class="ledger-row pending"><div><b>Strøm</b><small id="match-note">Venter på bilag</small></div><span>−1 240</span></div>
+<label class="demo-label" for="match">Velg bilag</label><select id="match"><option value="">Velg …</option><option value="42">42 · Kontorutstyr · 2 490 kr</option><option value="43">43 · Strøm · 1 240 kr</option></select>
+<div class="demo-actions"><span id="account-count">1 av 2 avstemt</span><button id="match-button">Koble bilag</button></div><p class="demo-feedback" id="match-feedback" role="status">Velg bilaget som passer beløpet.</p></div><div class="name"><h3>Sumro</h3><a href="https://www.sumro.no">sumro.no</a></div><p class="hva">Regnskap for små AS, med åpen regnskapskode.</p></article><article id="medro-demo"><div class="demo medro-demo" role="group" aria-label="Medro, interaktiv demo"><div class="demo-top"><b>Medro</b><span>Demo</span></div><p class="demo-hint">Se hvordan et pasientsvar endrer timeboken.</p>
+<div class="clinic-date"><small>Klinikkdagen</small><strong>Tirsdag 12. mai</strong></div>
+<div class="appointment"><time>09.00</time><div><b>Ada Berg</b><small>Konsultasjon · Ferdig</small></div></div>
+<div class="appointment active"><time>10.30</time><div><b>Jonas Eide</b><small id="patient-state">Videotime · Venter på svar</small></div><span id="patient-check" aria-hidden="true">?</span></div>
+<div class="patient-reply"><small>Prøv et svar fra pasienten</small><div class="demo-tabs"><button id="patient-confirm" aria-pressed="false">Bekreft time</button><button id="patient-change" aria-pressed="false">Be om ny tid</button></div></div>
+<p class="demo-feedback" id="patient-feedback" role="status">Pasientens svar vises i timeboken.</p></div><div class="name"><h3>Medro</h3><a href="https://www.medro.no/">medro.no</a></div><p class="hva">Et journalsystem for klinikker.</p></article><article id="sveiv-demo"><div class="demo sveiv-demo" role="group" aria-label="Sveiv, interaktiv demo"><div class="demo-top"><b>Sveiv</b><span>Demo</span></div><p class="demo-hint">Prøv en billett i døra på sommerkonserten.</p>
+<div class="sveiv-ticket"><span class="ticket-label">SOMMERKONSERT</span><strong>Velkommen inn!</strong><small>Lørdag 12. juni · kl. 18</small><div class="ticket-person"><b>Ada Solheim</b><span>2 billetter</span></div><div class="ticket-stamp" id="ticket-stamp">Ikke skannet</div></div>
+<div class="attendance"><span>Har kommet</span><strong id="attendance">61 av 84</strong></div><div class="attendance-track"><i id="attendance-bar" style="width:72.6%"></i></div>
+<div class="demo-actions"><button id="scan-ticket">Skann billetten</button><button class="quiet" id="reset-ticket">Nullstill</button></div><p class="demo-feedback" id="ticket-feedback" role="status">Én skanning slipper inn to gjester.</p></div><div class="name"><h3>Sveiv</h3><a href="https://www.sveiv.no">sveiv.no</a></div><p class="hva">Billetter, frivillige og nyhetsbrev for foreninger.</p></article><article id="heat-demo"><div class="demo heat-demo" role="group" aria-label="Heat Planner, interaktiv demo"><div class="demo-top"><b>Heat Planner</b><span>Demo</span></div><p class="demo-hint">Velg en time og se hvorfor varmen endres.</p>
+<div class="heat-hero"><div><small>Stua · Eksempelplan</small><strong id="heat-temp">21,0°</strong></div><span id="heat-mode">Komfort</span></div>
+<div class="heat-plot"><svg viewBox="0 0 280 95" role="img" aria-label="Eksempelplan: forvarming før pristoppen, deretter lavere måltemperatur"><path d="M0 75H280M0 40H280" stroke="#dde3e8"/><path d="M0 65H65V35H140V60H205V50H280" fill="none" stroke="#e9a23b" stroke-width="2" stroke-dasharray="4 3"/><path d="M0 65C40 65 65 55 90 42S125 35 150 45S190 65 215 57S260 50 280 50" fill="none" stroke="#1fa896" stroke-width="3"/><line id="heat-marker" x1="35" y1="5" x2="35" y2="90" stroke="#5b6cd9" stroke-width="2"/></svg><div class="plot-labels"><span>12</span><span>16</span><span>20</span></div></div>
+<label class="demo-label" for="heat-hour">Klokkeslett <output id="heat-time">13.00</output></label><input id="heat-hour" type="range" min="12" max="20" step="1" value="13">
+<p class="demo-feedback" id="heat-explanation" role="status">Følger ønsket temperatur før pristoppen.</p><small class="demo-foot">Grønn: forventet temperatur · stiplet: mål</small></div><div class="name"><h3>Heat Planner</h3><a href="https://github.com/aridder/ha-heat-planner">GitHub</a></div><p class="hva">Planlegger varmen etter komfort, strømpris og nettleie.</p></article><article id="land-demo"><div class="demo land-demo" role="group" aria-label="Slik ble landet formet, interaktiv demo"><div class="demo-top"><b>Landskapshistorie</b><span>Demo</span></div><p class="demo-hint">Dra i tiden og se landskapet endre seg.</p>
+<div class="geology-date"><strong id="geo-time">I dag</strong><span id="geo-name">Daler og fjorder</span></div>
+<svg class="geology" viewBox="0 0 280 155" role="img" aria-label="Forenklet snitt av landskap gjennom fire tidsperioder"><defs><linearGradient id="geo-sky" x2="0" y2="1"><stop stop-color="#162b38"/><stop offset="1" stop-color="#0c1116"/></linearGradient></defs><rect width="280" height="155" fill="url(#geo-sky)"/><path id="geo-back" fill="#64786d"/><path id="geo-front" fill="#b9a58c"/><path id="geo-ice" fill="#d9f1fa" opacity="0"/><path id="geo-sea" fill="#2c6a86" d="M0 130H280V155H0Z"/></svg>
+<label class="demo-label" for="geo-range">Tid i landskapet</label><input id="geo-range" type="range" min="0" max="3" step="1" value="3"><div class="plot-labels"><span>1,1 mrd. år</span><span>I dag</span></div><p class="demo-feedback" id="geo-description" role="status">Isen har satt spor i dalene og fjordene.</p></div><div class="name"><h3>Slik ble landet formet</h3><a href="https://www.landskapshistorie.no/">Utforsk</a></div><p class="hva">Norges landskap gjennom en milliard år.</p></article><article id="recall-demo"><div class="demo recall-demo" role="group" aria-label="Recall, interaktiv demo"><div class="demo-top"><b>Recall</b><span>Demo</span></div><p class="demo-hint">Søk etter en lyd og åpne opplysningene.</p>
+<label class="demo-label" for="recall-search">Søk i eksempelbiblioteket</label><input id="recall-search" type="search" value="bass" placeholder="Navn, prosjekt eller plugin …" autocomplete="off">
+<div class="recall-results" id="recall-results"></div><p class="demo-feedback" id="recall-empty" role="status" hidden>Ingen treff. Prøv «bass», «trommer» eller «Sytrus».</p>
+<div class="recall-detail" id="recall-detail" aria-live="polite"></div><small class="demo-foot">Visuell demo · ingen lyd eller lokale filer lastes inn.</small></div><div class="name"><h3>Recall</h3><a href="https://github.com/aridder/recall-releases/releases/latest">Last ned</a></div><p class="hva">Finn igjen lyder, patterns og oppsett fra FL Studio-prosjekter.</p></article></div>
     </div>
   </section>
 
@@ -306,6 +263,8 @@ dd a{display:inline-block;padding-block:6px}
         <ellipse cx="60" cy="108" rx="42" ry="9"/><path d="M18 108l7 22c2 4 16 7 35 7s33-3 35-7l7-22M32 116l4 19M46 117l2 20M60 117v20M74 117l-2 20M88 116l-4 19"/>
       </svg>
       <i id="kurv-mal"></i>
+      <div class="score-card" id="birdie" aria-hidden="true"><span>Hull 1 · Par 3</span><strong>Birdie! <b>−1</b></strong><small>Den satt.</small></div>
+      <span class="vh" id="birdie-announcement" role="status"></span>
     </div>
   </div>
 </footer>
@@ -352,6 +311,14 @@ dd a{display:inline-block;padding-block:6px}
       let a = 0, b = lengde;
       for (let i = 0; i < 20; i++) { const m = (a + b) / 2; alt.getPointAtLength(m).y < mal ? a = m : b = m; }
       const pt = alt.getPointAtLength(a);
+      const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      skive.style.display = reduced ? 'none' : '';
+      flydd.style.display = reduced ? 'none' : '';
+      if (p >= .999 && !$('birdie').classList.contains('landed')) {
+        $('birdie').classList.add('landed');
+        $('birdie').setAttribute('aria-hidden', 'false');
+        $('birdie-announcement').textContent = 'Birdie! Ett under par. Disken er i kurven.';
+      }
       skive.setAttribute('transform', `translate(${pt.x} ${pt.y})`);
       flydd.style.strokeDasharray = `${a} ${lengde + 10}`;
     };
@@ -381,80 +348,13 @@ dd a{display:inline-block;padding-block:6px}
       skive.removeAttribute('hidden');
       fly();
     };
-    let venter = 0;
-    const snart = f => () => { if (!venter) venter = requestAnimationFrame(() => { venter = 0; f(); }); };
+    const snart = f => { let venter = 0; return () => { if (!venter) venter = requestAnimationFrame(() => { venter = 0; f(); }); }; };
     new ResizeObserver(snart(tegn)).observe(document.body);
     addEventListener('scroll', snart(fly), { passive: true });
+    matchMedia('(prefers-reduced-motion: reduce)').addEventListener('change', fly);
     tegn();
   }
 
-  // Sumro: koble banklinja til bilaget
-  let koblet = false;
-  $('bank-k').onclick = () => {
-    koblet = !koblet;
-    $('bank').classList.toggle('on', !koblet);
-    $('bank-m').textContent = koblet ? '✓' : '?';
-    $('bank-b').textContent = koblet ? 'Bilag 43' : 'Ligner på bilag 43';
-    $('bank-a').textContent = koblet ? '0 kr' : '1 240 kr';
-    $('bank-k').textContent = koblet ? 'Angre' : 'Koble';
-  };
-
-  // Kraft: valgene flytter strøm og tillit
-  $('kraft-v').onclick = e => {
-    const knapp = e.target.closest('button');
-    if (!knapp) return;
-    knapp.setAttribute('aria-pressed', knapp.getAttribute('aria-pressed') !== 'true');
-    let strom = 52, tillit = 64;
-    for (const b of $('kraft-v').querySelectorAll('[aria-pressed=true]')) { strom += +b.dataset.s; tillit += +b.dataset.t; }
-    for (const [id, v] of [['kraft-s', strom], ['kraft-t', tillit]]) { $(id).textContent = v + ' %'; $(id + 'b').style.width = v + '%'; }
-  };
-
-  // Sveiv: antall billetter
-  let antall = 2;
-  const billetter = d => {
-    antall = Math.min(8, Math.max(1, antall + d));
-    $('bil-n').textContent = antall + (antall === 1 ? ' billett' : ' billetter');
-    $('bil-k').textContent = (antall * 250).toLocaleString('nb-NO') + ' kr';
-    $('bil-s').textContent = 84 + antall + ' av 120 plasser';
-    $('bil-b').style.width = (84 + antall) / 1.2 + '%';
-  };
-  $('bil-m').onclick = () => billetter(-1);
-  $('bil-p').onclick = () => billetter(1);
-
-  // Slik ble landet formet: fire tidspunkter, samme antall punkter
-  const tider = [
-    ['1,1 milliarder år siden', 'En fjellkjede reiser seg', [78, 50, 30, 14, 26, 12, 34, 56, 80]],
-    ['420 millioner år siden', 'Den kaledonske fjellkjeden', [40, 16, 28, 10, 22, 38, 56, 70, 82]],
-    ['20 000 år siden', 'Isen graver', [54, 48, 60, 88, 62, 50, 70, 80, 90]],
-    ['I dag', 'Daler og fjorder', [52, 44, 58, 104, 62, 46, 74, 66, 92]],
-  ];
-  const flate = (h, ned, demp) => {
-    const p = h.map((y, i) => [i * 33, Math.min(120, ned + y * demp)]);
-    let d = `M0 ${p[0][1]}`;
-    for (let i = 1; i < p.length; i++) { const m = (p[i - 1][0] + p[i][0]) / 2; d += `C${m} ${p[i - 1][1]} ${m} ${p[i][1]} ${p[i][0]} ${p[i][1]}`; }
-    return d + 'V120H0Z';
-  };
-  const land = () => {
-    const i = +$('land-r').value, [tid, navn, h] = tider[i];
-    $('land-t').textContent = tid;
-    $('land-n').textContent = navn;
-    $('land-r').setAttribute('aria-valuetext', `${tid}: ${navn}`);
-    $('land-b').setAttribute('d', flate(h, 0, 1));
-    $('land-f').setAttribute('d', flate(h, 34, .75));
-    $('land-d').setAttribute('d', flate(h, 70, .5));
-    $('land-i').setAttribute('d', 'M0 26C80 14 180 14 264 34V120H0Z');
-    $('land-i').setAttribute('opacity', i === 2 ? 1 : 0);
-  };
-  $('land-r').oninput = land;
-  land();
-
-  // Recall: søk
-  $('rec-q').oninput = () => {
-    const q = $('rec-q').value.trim().toLowerCase();
-    let treff = 0;
-    for (const r of $('rec-h').querySelectorAll('.row')) { r.hidden = treff === 3 || !r.textContent.toLowerCase().includes(q); if (!r.hidden) treff++; }
-    $('rec-0').hidden = treff > 0;
-  };
 }
 </script>
 </body>
