@@ -75,3 +75,9 @@ Familietid er lagt først i illustrasjonsrekken, med teksten «Tid med Jonathan 
 ## Liv i illustrasjonene
 
 Hver illustrasjon har nå en egen, lydløs animasjon: familie/hjerte, musikk, skitur, vannringer, skogstur og verktøybevegelse. De spilles én gang ved innrulling og kan spilles på nytt med klikk, berøring eller tastatur. Musepeker spiller også en ny runde når scenen er i ro. Hver runde stopper etter 4,2 sekunder; ingen uendelige løkker. Redusert bevegelse viser bare en rolig fargemarkering. Kontroller omfatter alle seks scener, tastatur, redusert bevegelse og mobilbredde.
+
+## Ti jubelanimasjoner og rolige interessetegninger
+
+Feilen med bare endret jubeltekst ble gjenskapt under «redusert bevegelse»: CSS stoppet også animasjon ved uttrykkelig trykk. Jubelen bruker nå nye Web Animations-objekter hver gang; forrige runde avbrytes. Automatisk jubel er fortsatt stille i redusert bevegelse, men «Ny jubel» spiller av den aktivt forespurte animasjonen. Ti ulike koreografier vises før sekvensen gjentas. Testen tests/celebrations.cjs kontrollerer faktisk bevegelse, ti ulike kropps-/armpositurer, raske gjentatte trykk, tastatur, stabil score og eksplisitt avspilling under redusert bevegelse på mobil og desktop.
+
+Etter brukerens tilbakemelding er interessetegningene gjort statiske igjen: ingen automatisk avspilling, musepekeravspilling eller animasjonsknapper. Undertittelen er «Om meg og det jeg arbeider og sysler med.»
