@@ -69,3 +69,5 @@ Etter tilbakemelding er bildet flyttet fra «Litt om meg» til kontaktdelen. Det
 Fem egne SVG-strektegninger viser musikk i skogen (uten lyd), topptur på ski, bading ved hytta, skogstur og laptop/3D-printer/CNC. De har korte, begrensede bevegelser første gang de kommer til syne. Teksten under frisbeen er fjernet.
 
 Ved birdie velges en av tre feiringer: bølge, hopp og dans, med et kort partikkelutbrudd. «Ny jubel» bytter variant og spiller feiringen på nytt uten å endre score eller flytte tastaturfokus. Knappen er deaktivert før landing. Ved redusert bevegelse vises jubelposituren og teksten uten animasjon. Kontroller dekker gjentatt jubel, ulike varianter, stabil score og skjermbredder 320–1440 px.
+
+Familietid er lagt først i illustrasjonsrekken, med teksten «Tid med Jonathan og Madeleine», etter brukerens uttrykkelige ønske. Seks illustrasjoner vises i seks, tre eller to kolonner etter skjermbredde.

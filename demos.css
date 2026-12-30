@@ -68,3 +68,5 @@ header:before{display:none}.tegning #topo1{opacity:.22}.tegning #topo2{opacity:.
 @media(max-width:1000px){.life-scenes{gap:16px}.life-scene figcaption{font-size:11px}}@media(max-width:760px){.life-scenes{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.life-scene:last-child{grid-column:1/-1;width:180px;justify-self:center}.small-joys{padding-block:48px}.life-scene figcaption{font-size:12px}footer{padding-bottom:300px}}
 @media(prefers-reduced-motion:reduce){.life-scene.scene-seen .scene-detail,.feiring[data-cheer] .friend,.feiring .arms-cheer,.feiring .cheer-rays,.feiring .celebration-sparks circle{animation:none}.scene-accent{transition:none}}
 .kurv .celebration-sparks{left:auto;right:0;width:280px;max-width:calc(100vw - 40px);overflow:hidden}
+
+.life-scenes{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.family-time .scene-accent{stroke:#cdb3d4}@media(max-width:1000px){.life-scenes{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}}@media(max-width:760px){.life-scenes{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 20px}.life-scene:last-child{grid-column:auto;width:auto;justify-self:auto}}
