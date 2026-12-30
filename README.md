@@ -26,3 +26,4 @@ Bruk `CHROMIUM_PATH=/usr/bin/chromium` hvis du vil bruke systemets Chromium. `DE
 Frisbeekastet har en egen regresjonskontroll: `node tests/flight.cjs` (samme miljøvariabler). Den sjekker synlighet gjennom scrollingen og at «Vis kastet» fungerer når redusert bevegelse er aktivert.
 
 Kontroller alle ti jubelvariantene og gjentatt avspilling med `CHROMIUM_PATH=/usr/bin/chromium node tests/celebrations.cjs` mens serveren kjører.
+Kontroller prosjektinndelingen, små interaksjoner og jubelknappens plassering med `CHROMIUM_PATH=/usr/bin/chromium node tests/details.cjs`.

@@ -81,3 +81,9 @@ Hver illustrasjon har nå en egen, lydløs animasjon: familie/hjerte, musikk, sk
 Feilen med bare endret jubeltekst ble gjenskapt under «redusert bevegelse»: CSS stoppet også animasjon ved uttrykkelig trykk. Jubelen bruker nå nye Web Animations-objekter hver gang; forrige runde avbrytes. Automatisk jubel er fortsatt stille i redusert bevegelse, men «Ny jubel» spiller av den aktivt forespurte animasjonen. Ti ulike koreografier vises før sekvensen gjentas. Testen tests/celebrations.cjs kontrollerer faktisk bevegelse, ti ulike kropps-/armpositurer, raske gjentatte trykk, tastatur, stabil score og eksplisitt avspilling under redusert bevegelse på mobil og desktop.
 
 Etter brukerens tilbakemelding er interessetegningene gjort statiske igjen: ingen automatisk avspilling, musepekeravspilling eller animasjonsknapper. Undertittelen er «Om meg og det jeg arbeider og sysler med.»
+
+## Tydeligere prosjekter og små oppdagelser
+
+Alle syv prosjekter har nå introduksjon før demoen, med egen kategori og nummer. Kraft beholder sin brede presentasjon. De seks øvrige vises i to brede kolonner på desktop og én på mobil, med egen ramme, farget kant og mer luft mellom hvert prosjekt. Dette endrer ikke demoenes særpreg eller innhold.
+
+«Ny jubel» og navnet på varianten er flyttet ut av scorekortet og plassert rett over tilskuerne. Scorekortet viser kun resultatet igjen. AR-disken kan snurres med klikk eller tastatur. Lyset i hytta kan slås av/på med en liten knapp; ingen automatisk animasjon er lagt tilbake på interessetegningene. tests/details.cjs dekker plassering, prosjektstruktur, de nye detaljene og mobilbredder.
