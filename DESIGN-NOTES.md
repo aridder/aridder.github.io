@@ -71,3 +71,7 @@ Fem egne SVG-strektegninger viser musikk i skogen (uten lyd), topptur på ski, b
 Ved birdie velges en av tre feiringer: bølge, hopp og dans, med et kort partikkelutbrudd. «Ny jubel» bytter variant og spiller feiringen på nytt uten å endre score eller flytte tastaturfokus. Knappen er deaktivert før landing. Ved redusert bevegelse vises jubelposituren og teksten uten animasjon. Kontroller dekker gjentatt jubel, ulike varianter, stabil score og skjermbredder 320–1440 px.
 
 Familietid er lagt først i illustrasjonsrekken, med teksten «Tid med Jonathan og Madeleine», etter brukerens uttrykkelige ønske. Seks illustrasjoner vises i seks, tre eller to kolonner etter skjermbredde.
+
+## Liv i illustrasjonene
+
+Hver illustrasjon har nå en egen, lydløs animasjon: familie/hjerte, musikk, skitur, vannringer, skogstur og verktøybevegelse. De spilles én gang ved innrulling og kan spilles på nytt med klikk, berøring eller tastatur. Musepeker spiller også en ny runde når scenen er i ro. Hver runde stopper etter 4,2 sekunder; ingen uendelige løkker. Redusert bevegelse viser bare en rolig fargemarkering. Kontroller omfatter alle seks scener, tastatur, redusert bevegelse og mobilbredde.
