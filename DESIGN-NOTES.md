@@ -63,3 +63,9 @@ Frisbeen i åpningen er deretter gitt skrå vinkel, en synlig støpt kant, lys p
 Bildet ved «Litt om meg» er hentet fra iCloud-albumet brukeren delte. Brukerens foto er beholdt uten beskjæring eller generative endringer. To eksisterende JPEG-størrelser fra albumet brukes med srcset, faste dimensjoner og lazy loading. Filene lagres i assets, slik at nettsiden ikke avhenger av den tidsbegrensede albumlenken.
 
 Etter tilbakemelding er bildet flyttet fra «Litt om meg» til kontaktdelen. Det vises mindre (180 px på desktop og 160 px på mobil), med hele motivet bevart. Om-seksjonen har igjen den opprinnelige tekstbredden.
+
+## Små interesser og ny jubel
+
+Fem egne SVG-strektegninger viser musikk i skogen (uten lyd), topptur på ski, bading ved hytta, skogstur og laptop/3D-printer/CNC. De har korte, begrensede bevegelser første gang de kommer til syne. Teksten under frisbeen er fjernet.
+
+Ved birdie velges en av tre feiringer: bølge, hopp og dans, med et kort partikkelutbrudd. «Ny jubel» bytter variant og spiller feiringen på nytt uten å endre score eller flytte tastaturfokus. Knappen er deaktivert før landing. Ved redusert bevegelse vises jubelposituren og teksten uten animasjon. Kontroller dekker gjentatt jubel, ulike varianter, stabil score og skjermbredder 320–1440 px.
